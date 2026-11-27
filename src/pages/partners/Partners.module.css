@@ -1,0 +1,130 @@
+.partners {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.partner {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+  transition: background-color var(--dur) var(--ease);
+}
+
+.partner:hover {
+  background: var(--bg-2);
+}
+
+.logoWrap {
+  display: grid;
+  place-items: center;
+  height: 170px;
+  padding: 1.5rem;
+}
+
+.logoWrap img {
+  max-width: 64%;
+  max-height: 100px;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.85;
+  transition:
+    filter 0.5s var(--ease),
+    opacity 0.5s var(--ease),
+    transform 0.5s var(--ease);
+}
+
+.partner:hover .logoWrap img {
+  filter: none;
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.partnerBody {
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+  padding: 0 1.6rem 1.8rem;
+}
+
+.partnerBody h3 {
+  font-size: 1.25rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+  margin-top: 0.6rem;
+}
+
+.prozis {
+  display: grid;
+  gap: clamp(2rem, 1rem + 4vw, 5rem);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .prozis {
+    grid-template-columns: 1fr 1.15fr;
+  }
+}
+
+.prozisText {
+  display: grid;
+  justify-items: start;
+  gap: 1.2rem;
+}
+
+.prozisText h2 {
+  font-size: var(--fs-3xl);
+}
+
+.prozisText > p {
+  max-width: 46ch;
+  color: var(--text-2);
+  font-size: var(--fs-md);
+}
+
+.prozisLogo {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.steps {
+  list-style: none;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+.step {
+  display: grid;
+  align-content: start;
+  gap: 0.6rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.stepNum {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.step h3 {
+  font-size: 1.3rem;
+}
+
+.step p {
+  color: var(--muted);
+}

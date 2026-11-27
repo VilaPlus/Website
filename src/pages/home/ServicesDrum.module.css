@@ -1,0 +1,196 @@
+.drum {
+  --card-w: clamp(220px, 21.5vw, 440px);
+  --card-h: calc(var(--card-w) * 1.36);
+  position: relative;
+  overflow-x: auto;
+  scrollbar-width: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.drum::-webkit-scrollbar {
+  display: none;
+}
+
+.track {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  padding-inline: var(--gutter);
+  list-style: none;
+}
+
+.slide {
+  flex: 0 0 auto;
+  width: var(--card-w);
+  height: var(--card-h);
+  transition: filter 0.5s ease;
+}
+
+/* ===== Curva 3D (ativada por JS) ===== */
+.drum[data-active] {
+  height: calc(var(--card-h) * 1.22);
+  overflow: hidden;
+  perspective: var(--persp, 1500px);
+  perspective-origin: 50% 50%;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.drum[data-dragging] {
+  cursor: grabbing;
+}
+
+.drum[data-dragging] a {
+  pointer-events: none;
+}
+
+.drum[data-active] .track {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: auto;
+  padding: 0;
+  transform-style: preserve-3d;
+  /* o plano da lista corta os cartões inclinados: só os cartões recebem o rato */
+  pointer-events: none;
+}
+
+.drum[data-active] .slide {
+  position: absolute;
+  left: calc(50% - var(--card-w) / 2);
+  top: calc(50% - var(--card-h) / 2);
+  backface-visibility: hidden;
+  pointer-events: auto;
+  will-change: transform;
+}
+
+/* no hover os outros ficam a preto e branco (como no original) */
+@media (hover: hover) {
+  .drum:has(.slide:hover) .slide:not(:hover) {
+    filter: grayscale(1);
+  }
+}
+
+.card {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ink);
+  color: #fff;
+  text-decoration: none;
+}
+
+.card:hover {
+  color: #fff;
+}
+
+.card:focus-visible {
+  border-radius: 0;
+  box-shadow: inset 0 0 0 4px var(--gold);
+}
+
+.img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s var(--ease);
+}
+
+.card:hover .img {
+  transform: scale(1.07);
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 45%, rgb(10 24 36 / 0.88) 100%);
+}
+
+.body {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: grid;
+  padding: clamp(1.1rem, 1.5vw, 1.9rem);
+}
+
+.title {
+  font-size: clamp(1.7rem, 2.5vw, 3rem);
+  font-weight: 700;
+  font-stretch: var(--display-stretch);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.text {
+  display: grid;
+  grid-template-rows: 0fr;
+  color: #d3dce4;
+  font-size: clamp(0.85rem, 0.95vw, 1.05rem);
+  line-height: 1.45;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.5s var(--ease),
+    opacity 0.5s var(--ease);
+}
+
+.text > span {
+  min-height: 0;
+  overflow: hidden;
+  padding-top: 0;
+  transition: padding 0.5s var(--ease);
+}
+
+.card:hover .text,
+.card:focus-visible .text {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.card:hover .text > span,
+.card:focus-visible .text > span {
+  padding-top: 0.7rem;
+}
+
+.more {
+  position: absolute;
+  top: clamp(0.9rem, 1.2vw, 1.5rem);
+  right: clamp(0.9rem, 1.2vw, 1.5rem);
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  background: var(--gold);
+  color: var(--ink);
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.45s var(--ease);
+}
+
+.more svg {
+  width: 22px;
+  height: 22px;
+}
+
+.card:hover .more,
+.card:focus-visible .more {
+  clip-path: inset(0);
+}
+
+@media (max-width: 760px) {
+  .drum {
+    --card-w: 64vw;
+  }
+}
+
+@media (hover: none) {
+  .text {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+  .text > span {
+    padding-top: 0.6rem;
+  }
+}

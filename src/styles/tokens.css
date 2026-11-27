@@ -1,0 +1,96 @@
+:root {
+  /* ===== Identidade Vila Plus ===== */
+  --navy: #1f5073; /* azul do logótipo */
+  --navy-2: #2a6896;
+  --ink: #0a1824; /* azul quase preto (secções escuras, texto) */
+  --ink-2: #13283a;
+  --ink-3: #1b3449;
+  --gold: #d4af37; /* dourado Vila Plus */
+  --gold-2: #e8c75a;
+  --gold-3: #b8922a;
+  --graphite: #3e3f42; /* cinza do logótipo */
+  --wall: #0a74b0; /* azul das paredes do ginásio */
+  --wall-2: #1f91c1;
+
+  --text: #0f1c28;
+  --text-2: #324253;
+  --muted: #66727e;
+  --line: #e7e9ec;
+  --line-dark: rgb(255 255 255 / 0.12);
+  --bg: #ffffff;
+  --bg-2: #f6f7f8;
+  --bg-3: #eef0f2;
+
+  --ok: #16a34a;
+  --warn: #d97706;
+  --danger: #dc2626;
+
+  /* ===== Tipografia ===== */
+  --font: 'Archivo Variable', 'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --display-stretch: 72%; /* condensado, como as letras do logótipo (só títulos grandes) */
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.2rem;
+  --fs-xl: clamp(1.4rem, 1.15rem + 0.9vw, 1.8rem);
+  --fs-2xl: clamp(1.6rem, 1.35rem + 1vw, 2.2rem);
+  --fs-3xl: clamp(2.1rem, 1.6rem + 2.2vw, 3.5rem);
+  --fs-4xl: clamp(2.7rem, 1.5rem + 5vw, 6.6rem);
+  --fs-hero: clamp(2.5rem, 0.6rem + 7.6vw, 7rem);
+
+  /* ===== Espaço e forma ===== */
+  --container: 1360px;
+  --gutter: clamp(1.1rem, 0.6rem + 2.2vw, 2.25rem);
+  --section-y: clamp(5rem, 3.5rem + 6vw, 9.5rem);
+  --radius-sm: 2px;
+  --radius: 4px;
+  --radius-lg: 6px;
+
+  --shadow-sm: 0 1px 2px rgb(10 24 36 / 0.06);
+  --shadow: 0 12px 32px -16px rgb(10 24 36 / 0.22);
+  --shadow-lg: 0 30px 60px -30px rgb(10 24 36 / 0.4);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur: 0.3s;
+
+  --bar-h: 76px; /* barra do menu */
+  --header-total: 116px; /* barra de aviso + menu (atualizado por JS) */
+  --focus: 0 0 0 3px rgb(212 175 55 / 0.6);
+
+  /* Aliases (nomes usados em alguns componentes) */
+  --navy-950: var(--ink);
+  --navy-900: var(--ink);
+  --navy-800: var(--ink-2);
+  --navy-700: var(--navy);
+  --navy-600: var(--navy-2);
+  --navy-500: #3b7fb0;
+  --navy-100: #e1e9f0;
+  --navy-50: #eef3f7;
+  --gold-600: var(--gold-3);
+  --gold-500: var(--gold);
+  --gold-400: var(--gold-2);
+  --gold-100: #f7eecd;
+  --surface: #fff;
+  --surface-2: var(--bg-2);
+  --surface-3: var(--bg-3);
+  --line-strong: #cfd5dc;
+  --radius-pill: 999px;
+  --shadow-xs: 0 1px 2px rgb(10 24 36 / 0.06);
+  --ok-bg: #ecfdf3;
+  --warn-bg: #fff7e6;
+  --danger-bg: #fef2f2;
+  --font-sans: var(--font);
+  --font-display: var(--font);
+
+  color-scheme: light;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --bar-h: 64px;
+    --header-total: 120px;
+  }
+}

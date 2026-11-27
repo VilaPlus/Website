@@ -1,0 +1,141 @@
+.wrap {
+  display: grid;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+}
+
+@media (min-width: 1140px) {
+  .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.single {
+  grid-template-columns: minmax(0, 480px) !important;
+  justify-content: center;
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.day:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.today {
+  border-top-color: var(--gold);
+}
+
+.dayHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 1.1rem 1.1rem 0.7rem;
+}
+
+.dayHeader h3 {
+  font-size: 1.05rem;
+}
+
+.todayTag {
+  color: var(--gold-3);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.list {
+  list-style: none;
+  display: grid;
+  padding: 0 0.5rem 0.75rem;
+}
+
+.row {
+  display: grid;
+  gap: 0.05rem;
+  padding: 0.65rem 0.6rem;
+  border-top: 1px solid var(--line);
+}
+
+.time {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.name {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.live {
+  border-radius: var(--radius-sm);
+  border-top-color: transparent;
+  background: var(--ink);
+}
+
+.live .time {
+  color: var(--gold);
+}
+
+.live .name {
+  color: #fff;
+}
+
+.live + .row {
+  border-top-color: transparent;
+}
+
+.past {
+  opacity: 0.4;
+}
+
+.liveTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.2rem;
+  color: #86efac;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.none {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.1rem 1.2rem;
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+.none svg {
+  width: 18px;
+  height: 18px;
+}
+
+.rowSkeleton {
+  display: block;
+  height: 48px;
+  margin-top: 0.4rem;
+}

@@ -1,0 +1,190 @@
+.list {
+  position: relative;
+  padding-top: clamp(3rem, 2rem + 4vw, 6rem);
+}
+
+.project {
+  --p: 1; /* sem JS a foto aparece inteira */
+  --o: calc(var(--p) * var(--p) * (3 - 2 * var(--p)));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: #fff;
+}
+
+/* ===== Foto em quatro discos que se juntam ===== */
+.media {
+  --bw: calc(21% + 4.4% * var(--o));
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 62vw;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: none;
+  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-repeat: no-repeat;
+  mask-position:
+    0% 50%, 33.333% 50%, 66.666% 50%, 100% 50%;
+  mask-size:
+    var(--bw) calc(100% * (0.2 + 0.8 * var(--o))), var(--bw) calc(100% * (0.42 + 0.58 * var(--o))),
+    var(--bw) calc(100% * (0.68 + 0.32 * var(--o))), var(--bw) calc(100% * (0.9 + 0.1 * var(--o)));
+}
+
+.reverse .media {
+  mask-size:
+    var(--bw) calc(100% * (0.9 + 0.1 * var(--o))), var(--bw) calc(100% * (0.68 + 0.32 * var(--o))),
+    var(--bw) calc(100% * (0.42 + 0.58 * var(--o))), var(--bw) calc(100% * (0.2 + 0.8 * var(--o)));
+}
+
+.media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease);
+}
+
+.media:hover img {
+  transform: scale(1.04);
+}
+
+.mediaCount {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.mediaCount svg {
+  width: 16px;
+  height: 16px;
+}
+
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  justify-items: start;
+  gap: 1.35rem;
+  padding: clamp(2rem, 1rem + 4vw, 3.5rem) var(--gutter) clamp(3.5rem, 2rem + 5vw, 5rem);
+}
+
+.chip {
+  color: var(--wall);
+  font-weight: 600;
+}
+
+.body h2 {
+  font-size: clamp(2.9rem, 1.4rem + 5.4vw, 7.2rem);
+  line-height: 0.9;
+}
+
+.summary {
+  max-width: 34rem;
+  font-size: var(--fs-md);
+  color: var(--text-2);
+}
+
+.features {
+  width: 100%;
+  max-width: 36rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+
+.actions {
+  gap: 1.5rem;
+  margin-top: 0.4rem;
+}
+
+@media (min-width: 900px) {
+  .project {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    min-height: 92svh;
+  }
+
+  .reverse {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  }
+
+  .reverse .media {
+    order: 2;
+  }
+
+  .media {
+    min-height: 0;
+  }
+
+  .body {
+    padding: 3rem clamp(2rem, 5vw, 6rem);
+  }
+
+  .reverse .body {
+    padding-left: max(var(--gutter), calc((100vw - var(--container)) / 2));
+  }
+}
+
+/* empilham-se com o scroll (só com altura suficiente para o texto caber) */
+@media (min-width: 900px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
+  .project {
+    position: sticky;
+    top: 0;
+    min-height: 100svh;
+  }
+}
+
+.modalGrid {
+  display: grid;
+  gap: 1.75rem;
+}
+
+@media (min-width: 880px) {
+  .modalGrid {
+    grid-template-columns: 1.3fr 1fr;
+    align-items: start;
+  }
+}
+
+.modalInfo {
+  display: grid;
+  justify-items: start;
+  gap: 1.4rem;
+}
+
+.modalLead {
+  font-size: var(--fs-md);
+  color: var(--text-2);
+}
+
+.facts {
+  width: 100%;
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+
+.facts div {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.facts dt {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.facts dd {
+  margin: 0;
+  color: var(--text-2);
+}

@@ -1,0 +1,87 @@
+.whatsapp {
+  position: fixed;
+  right: max(1.1rem, env(safe-area-inset-right));
+  bottom: max(1.1rem, env(safe-area-inset-bottom));
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+  /* animação original: "fabPulse" (anel dourado) */
+  animation: fab-pulse 2s infinite;
+  transition: transform 0.25s var(--ease);
+}
+
+.whatsapp:hover {
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+@keyframes fab-pulse {
+  0% {
+    box-shadow:
+      0 8px 24px rgb(0 0 0 / 0.25),
+      0 0 0 0 rgb(212 175 55 / 0.6);
+  }
+  70% {
+    box-shadow:
+      0 8px 24px rgb(0 0 0 / 0.25),
+      0 0 0 16px rgb(212 175 55 / 0);
+  }
+  100% {
+    box-shadow:
+      0 8px 24px rgb(0 0 0 / 0.25),
+      0 0 0 0 rgb(212 175 55 / 0);
+  }
+}
+
+/* Seta "scroll" (original: canto inferior esquerdo, a saltar) */
+.hint {
+  position: fixed;
+  left: max(1.25rem, env(safe-area-inset-left));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  z-index: 40;
+  color: var(--wall);
+  opacity: 0.8;
+  pointer-events: none;
+  animation: bounce 1.5s infinite;
+  transition: opacity 0.4s var(--ease);
+}
+
+.hint svg {
+  width: 26px;
+  height: 26px;
+  stroke-width: 2;
+}
+
+.hintHidden {
+  opacity: 0;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp,
+  .hint {
+    animation: none;
+  }
+}
+
+@media print {
+  .whatsapp,
+  .hint {
+    display: none;
+  }
+}

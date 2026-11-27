@@ -1,0 +1,21 @@
+.main {
+  outline: none;
+}
+
+/* Páginas sem foto no topo: afastar do cabeçalho fixo. */
+.offset {
+  padding-top: var(--header-total);
+}
+
+/* browsers sem View Transitions: aparece com um fade simples */
+@supports not (view-transition-name: none) {
+  .page {
+    animation: page-in 0.6s var(--ease) both;
+  }
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+  }
+}

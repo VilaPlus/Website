@@ -1,0 +1,70 @@
+.band {
+  --p: 1; /* sem JS fica logo azul */
+  --o: clamp(0, (var(--p) - 0.04) / 0.82, 1);
+  --up: min(1, var(--o) * 2); /* 1.ª metade: os discos crescem até ao perfil do halter */
+  --fill: max(0, var(--o) * 2 - 1); /* 2.ª metade: juntam-se e enchem tudo */
+  position: relative;
+  min-height: clamp(460px, 82svh, 860px);
+  overflow: hidden;
+  background: #fff;
+}
+
+.under,
+.over {
+  position: absolute;
+  inset: 0;
+}
+
+.over {
+  --bw: calc(10.6% + 2.2% * var(--fill));
+  --a: calc(100% * (0.8 * var(--up) + 0.2 * var(--fill)));
+  --b: calc(100% * (0.62 * var(--up) + 0.38 * var(--fill)));
+  --c: calc(100% * (0.39 * var(--up) + 0.61 * var(--fill)));
+  --d: calc(100% * (0.23 * var(--up) + 0.77 * var(--fill)));
+  background: var(--wall);
+  color: #fff;
+  mask-image:
+    linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0),
+    linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-repeat: no-repeat;
+  mask-position:
+    0% 50%, 14.2857% 50%, 28.5714% 50%, 42.8571% 50%, 57.1428% 50%, 71.4285% 50%, 85.7142% 50%, 100% 50%;
+  mask-size:
+    var(--bw) var(--d), var(--bw) var(--c), var(--bw) var(--b), var(--bw) var(--a), var(--bw) var(--a), var(--bw) var(--b),
+    var(--bw) var(--c), var(--bw) var(--d);
+}
+
+.under {
+  color: var(--ink);
+}
+
+.inner {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1.75rem;
+  height: 100%;
+  text-align: center;
+}
+
+.title {
+  font-size: clamp(2rem, 0.4rem + 7.3vw, 8.6rem);
+  line-height: 0.92;
+}
+
+.text {
+  font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.35rem);
+}
+
+/* as duas camadas têm de ter a mesma altura */
+.spacer {
+  min-height: 50px;
+}
+
+@media (max-width: 460px) {
+  .spacer {
+    display: grid;
+    width: 100%;
+    min-height: 112px;
+  }
+}

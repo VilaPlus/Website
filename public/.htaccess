@@ -1,0 +1,36 @@
+# Configuração para alojamento Apache (alternativa à Vercel).
+# Publica o conteúdo da pasta dist/ (gerada por `npm run build`).
+
+Options -MultiViews
+DirectoryIndex index.html
+RewriteEngine On
+RewriteBase /
+
+# Endereços antigos → novos
+RewriteRule ^pages/index\.html$ / [R=301,L]
+RewriteRule ^pages/servicosv2\.html$ /servicos [R=301,L]
+RewriteRule ^pages/projetosv2\.html$ /projetos [R=301,L]
+RewriteRule ^pages/portfoliov2\.html$ /galeria [R=301,L]
+RewriteRule ^pages/treinadoresv2\.html$ /treinadores [R=301,L]
+RewriteRule ^pages/parceriasv2\.html$ /parcerias [R=301,L]
+RewriteRule ^pages/lojav2\.html$ /loja [R=301,L]
+RewriteRule ^pages/noticiasv2\.html$ /noticias [R=301,L]
+RewriteRule ^pages/contactsv2\.html$ /contactos [R=301,L]
+
+# /servicos → /servicos/index.html (sem barra final)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^(.+?)/?$ $1/index.html [L]
+
+# Artigos de notícias (renderizados no browser)
+RewriteRule ^noticias/[^/]+/?$ spa.html [L]
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

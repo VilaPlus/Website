@@ -1,0 +1,120 @@
+@property --grow {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 1;
+}
+
+.hero {
+  padding-top: calc(var(--header-total) + clamp(2rem, 1rem + 4vw, 5rem));
+  background: #fff;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem 4rem;
+  align-items: end;
+}
+
+@media (min-width: 960px) {
+  .head {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+  }
+}
+
+.title {
+  max-width: 15ch;
+  font-size: clamp(2.4rem, 1rem + 7.2vw, 8.6rem);
+  line-height: 0.9;
+  color: var(--ink);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.mask {
+  display: inline-block;
+  overflow: hidden;
+  padding: 0.16em 0.04em 0.2em 0;
+  margin: -0.16em 0.17em -0.2em 0;
+  vertical-align: top;
+}
+
+.mask > span {
+  display: inline-block;
+  animation: rise 0.9s var(--ease) backwards;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(135%);
+  }
+}
+
+.side {
+  display: grid;
+  gap: 1.6rem;
+  animation: fade-up 0.8s var(--ease) 0.35s backwards;
+}
+
+.lead {
+  color: var(--text-2);
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.15rem);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+/* ===== A fotografia vista pelos discos =====
+   Uma só imagem com uma máscara de 8 barras; `--p` (scroll) leva-as até à altura toda. */
+.media {
+  --p: 0;
+  --o: calc(var(--p) * var(--p) * (3 - 2 * var(--p)));
+  --bw: calc(11.1% + 1.6% * var(--o));
+  --a: calc(100% * var(--grow) * (0.9 + 0.1 * var(--o)));
+  --b: calc(100% * var(--grow) * (0.74 + 0.26 * var(--o)));
+  --c: calc(100% * var(--grow) * (0.52 + 0.48 * var(--o)));
+  --d: calc(100% * var(--grow) * (0.32 + 0.68 * var(--o)));
+  height: clamp(300px, 74svh, 860px);
+  margin-top: clamp(1.75rem, 1rem + 2.5vw, 3.5rem);
+  margin-inline: calc((1 - var(--o)) * var(--gutter));
+  overflow: hidden;
+  mask-image:
+    linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0),
+    linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-repeat: no-repeat;
+  mask-position:
+    0% 50%, 14.2857% 50%, 28.5714% 50%, 42.8571% 50%, 57.1428% 50%, 71.4285% 50%, 85.7142% 50%, 100% 50%;
+  mask-size:
+    var(--bw) var(--d), var(--bw) var(--c), var(--bw) var(--b), var(--bw) var(--a), var(--bw) var(--a), var(--bw) var(--b),
+    var(--bw) var(--c), var(--bw) var(--d);
+  animation: grow 1.3s cubic-bezier(0.2, 1.1, 0.3, 1) 0.1s backwards;
+}
+
+@keyframes grow {
+  from {
+    --grow: 0;
+  }
+}
+
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(calc(1.12 - 0.12 * var(--o)));
+}
+
+@media (max-width: 720px) {
+  .media {
+    height: 58svh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .media {
+    --p: 1;
+  }
+}

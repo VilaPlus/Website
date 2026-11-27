@@ -1,0 +1,42 @@
+.logo {
+  display: block;
+  overflow: visible;
+}
+
+.navy,
+.grey {
+  transition: fill 0.4s var(--ease);
+}
+
+.navy {
+  fill: var(--navy);
+}
+
+.grey {
+  fill: var(--graphite);
+}
+
+.logo[data-variant='white'] .navy,
+.logo[data-variant='white'] .grey {
+  fill: #fff;
+}
+
+/* os discos entram na barra ao passar o rato no logótipo */
+a:hover > .logo .plate {
+  animation: load-plate 0.6s cubic-bezier(0.34, 1.4, 0.64, 1) backwards;
+}
+
+a:hover > .logo .plate:nth-child(1) {
+  animation-delay: 0.18s;
+}
+
+a:hover > .logo .plate:nth-child(2) {
+  animation-delay: 0.09s;
+}
+
+@keyframes load-plate {
+  from {
+    opacity: 0;
+    transform: translateX(calc(var(--from) * 260px));
+  }
+}

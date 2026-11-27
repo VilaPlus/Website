@@ -1,0 +1,134 @@
+/* ================= Transição entre páginas: os 8 discos do logótipo =================
+   A página nova é revelada por oito barras que crescem do centro para cima e para baixo,
+   com o perfil do halter (as do meio primeiro). */
+@property --vt-a {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --vt-b {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --vt-c {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --vt-d {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 100%;
+}
+
+@property --vt-bar {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 12.8%;
+}
+
+:root[data-vt='page']::view-transition-group(root) {
+  animation-duration: 0.95s;
+}
+
+:root[data-vt='page']::view-transition-old(root) {
+  animation: vt-old 0.95s var(--ease) both;
+  mix-blend-mode: normal;
+}
+
+:root[data-vt='page']::view-transition-new(root) {
+  mix-blend-mode: normal;
+  mask-image:
+    linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0),
+    linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-repeat: no-repeat;
+  mask-position:
+    0% 50%, 14.2857% 50%, 28.5714% 50%, 42.8571% 50%, 57.1428% 50%, 71.4285% 50%, 85.7142% 50%, 100% 50%;
+  mask-size:
+    var(--vt-bar) var(--vt-d), var(--vt-bar) var(--vt-c), var(--vt-bar) var(--vt-b), var(--vt-bar) var(--vt-a),
+    var(--vt-bar) var(--vt-a), var(--vt-bar) var(--vt-b), var(--vt-bar) var(--vt-c), var(--vt-bar) var(--vt-d);
+  animation: vt-plates 0.95s both;
+}
+
+@keyframes vt-plates {
+  0% {
+    --vt-a: 0%;
+    --vt-b: 0%;
+    --vt-c: 0%;
+    --vt-d: 0%;
+    --vt-bar: 8%;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  48% {
+    --vt-a: 64%;
+    --vt-b: 49%;
+    --vt-c: 30%;
+    --vt-d: 16%;
+    --vt-bar: 9.5%;
+    animation-timing-function: cubic-bezier(0.7, 0, 0.2, 1);
+  }
+  100% {
+    --vt-a: 100%;
+    --vt-b: 100%;
+    --vt-c: 100%;
+    --vt-d: 100%;
+    --vt-bar: 12.8%;
+  }
+}
+
+/* a página antiga desvanece sobre o azul do ginásio */
+:root[data-vt='page']::view-transition {
+  background: var(--wall);
+}
+
+@keyframes vt-old {
+  55%,
+  to {
+    opacity: 0;
+  }
+}
+
+/* o menu e o botão do WhatsApp ficam fora da máscara */
+:root[data-vt] .vt-header {
+  view-transition-name: vp-header;
+}
+
+:root[data-vt] .vt-fab {
+  view-transition-name: vp-fab;
+}
+
+::view-transition-group(vp-header),
+::view-transition-group(vp-fab) {
+  z-index: 10;
+}
+
+/* ================= Filtros: os cartões deslizam para a nova posição ================= */
+:root[data-vt='list'] [data-vt-item] {
+  view-transition-name: var(--vt-name);
+  animation: none !important;
+}
+
+:root[data-vt='list']::view-transition-group(*) {
+  animation-duration: 0.55s;
+  animation-timing-function: var(--ease);
+}
+
+:root[data-vt='list']::view-transition-old(root) {
+  display: none;
+}
+
+:root[data-vt='list']::view-transition-new(root) {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,57 @@
+.item {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.55rem;
+  min-height: 1.6em;
+}
+
+.item strong {
+  font-weight: 700;
+}
+
+.detail {
+  color: inherit;
+  opacity: 0.7;
+}
+
+.classes {
+  color: var(--wall);
+  font-weight: 700;
+}
+
+.placeholder {
+  width: 220px;
+  height: 1.2em;
+  border-radius: 4px;
+  background: rgb(127 127 127 / 0.2);
+}
+
+.inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 2.25rem;
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+
+.block {
+  display: grid;
+  gap: 0.9rem;
+  color: var(--text);
+}
+
+.row {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.kicker {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+
+.block .item {
+  font-size: 1.05rem;
+}
+

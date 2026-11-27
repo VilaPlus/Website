@@ -1,0 +1,38 @@
+.wrap {
+  display: grid;
+  place-items: center;
+  min-height: 72vh;
+  padding: var(--section-y) 0;
+  text-align: center;
+}
+
+.wrap :global(.container) {
+  display: grid;
+  justify-items: center;
+  gap: 1.5rem;
+}
+
+.code {
+  color: var(--bg-3);
+  font-size: clamp(6rem, 4rem + 10vw, 12rem);
+  font-weight: 700;
+  font-stretch: var(--display-stretch);
+  line-height: 0.8;
+}
+
+.wrap h1 {
+  font-size: var(--fs-3xl);
+}
+
+.text {
+  max-width: 48ch;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1rem;
+}

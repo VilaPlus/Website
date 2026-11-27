@@ -1,0 +1,160 @@
+.services {
+  overflow: clip;
+}
+
+.more {
+  margin-top: clamp(1.75rem, 1.25rem + 1.5vw, 3rem);
+}
+
+/* ================= SOBRE ================= */
+.about {
+  padding-top: clamp(2rem, 1rem + 3vw, 5rem);
+}
+
+.aboutGrid {
+  display: grid;
+  gap: 1.5rem clamp(2rem, 1rem + 4vw, 5rem);
+  margin-top: clamp(2.5rem, 2rem + 3vw, 5rem);
+}
+
+@media (min-width: 900px) {
+  .aboutGrid {
+    grid-template-columns: 1fr 1fr;
+    margin-left: 25%;
+  }
+}
+
+.aboutText {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 1.15rem;
+  color: var(--text-2);
+  font-size: var(--fs-md);
+}
+
+.aboutText h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.9rem;
+  color: var(--ink);
+  font-size: 1.35rem;
+}
+
+.since {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+/* ================= HORÁRIOS ================= */
+.hoursFoot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.75rem 3rem;
+  margin-top: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+}
+
+.hoursFoot :global(.btn-row) {
+  gap: 1.75rem;
+}
+
+.hours {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 3rem;
+  margin: 0;
+}
+
+.hours dt {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+
+.hours dd {
+  margin: 0.25rem 0 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+.range {
+  display: block;
+}
+
+.note {
+  flex: 1 1 18rem;
+  max-width: 40ch;
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+
+/* ================= TREINADORES ================= */
+.team {
+  overflow: clip;
+}
+
+/* ================= CONTACTOS ================= */
+.contact {
+  display: grid;
+  gap: clamp(2rem, 1rem + 3vw, 4rem);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .contact {
+    grid-template-columns: 1fr 1.4fr;
+  }
+}
+
+.contactInfo {
+  display: grid;
+  border-top: 1px solid var(--line);
+}
+
+.infoItem {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.infoItem a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color var(--dur) var(--ease);
+}
+
+.infoItem a:hover {
+  color: var(--navy);
+}
+
+.big {
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  word-break: break-word;
+}
+
+.socialRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+}
+
+.socialRow a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+
+.socialRow svg {
+  width: 18px;
+  height: 18px;
+}

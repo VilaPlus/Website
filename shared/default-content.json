@@ -1,0 +1,2700 @@
+{
+ "settings": {
+  "name": "Vila Plus",
+  "legalName": "Ginásio Vila Plus",
+  "tagline": "Saúde. Força. Comunidade.",
+  "description": "Ginásio em Vila Caiz com treino personalizado, musculação, aulas de grupo, fisioterapia e nutrição. Sem fidelização — marca já a tua aula experimental gratuita.",
+  "foundedYear": 2023,
+  "footerText": "O teu ginásio de eleição em Vila Caiz.",
+  "ogImage": "/og-image.jpg",
+  "dataSource": "sheet",
+  "sheetId": "1gP5zGNPFhCZVxOOReWSZZz64E6I-klfuMgu5p9DH2AM"
+ },
+ "contact": {
+  "phone": "+351 931 999 690",
+  "whatsapp": "351931999690",
+  "whatsappMessage": "Olá! Gostava de saber mais sobre o Vila Plus.",
+  "email": "info@vilaplus.pt",
+  "street": "Rua Padre Álvaro da Silva Barbosa",
+  "postalCode": "4600-782",
+  "locality": "Vila Caiz",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rua%20Padre%20%C3%81lvaro%20da%20Silva%20Barbosa%2C%204600-782%20Vila%20Caiz",
+  "mapsEmbedUrl": "https://www.google.com/maps?q=Rua%20Padre%20%C3%81lvaro%20da%20Silva%20Barbosa%2C%204600-782%20Vila%20Caiz&output=embed",
+  "instagram": "https://www.instagram.com/vilaplus.pt/",
+  "instagramLabel": "@vilaplus.pt",
+  "facebook": "https://www.facebook.com/p/Vila-Plus-61552410020366/",
+  "facebookLabel": "facebook.com/vilaplus",
+  "trialUrl": "https://www.regyfit.com/admin2/modulos/crm/site_integrations/aula_experimental.php?id_box=2064&id_int=4&acs=d78b8f480898e2d6afd80418263be90f&lang=pt&site=n"
+ },
+ "hours": {
+  "week": {
+   "0": [],
+   "1": [
+    {
+     "start": "07:00",
+     "end": "13:00"
+    },
+    {
+     "start": "16:00",
+     "end": "22:00"
+    }
+   ],
+   "2": [
+    {
+     "start": "07:00",
+     "end": "13:00"
+    },
+    {
+     "start": "16:00",
+     "end": "22:00"
+    }
+   ],
+   "3": [
+    {
+     "start": "07:00",
+     "end": "13:00"
+    },
+    {
+     "start": "16:00",
+     "end": "22:00"
+    }
+   ],
+   "4": [
+    {
+     "start": "07:00",
+     "end": "13:00"
+    },
+    {
+     "start": "16:00",
+     "end": "22:00"
+    }
+   ],
+   "5": [
+    {
+     "start": "07:00",
+     "end": "13:00"
+    },
+    {
+     "start": "16:00",
+     "end": "22:00"
+    }
+   ],
+   "6": [
+    {
+     "start": "09:00",
+     "end": "17:00"
+    }
+   ]
+  },
+  "closures": [],
+  "note": "Os horários podem sofrer ajustes em feriados. Consulta as nossas redes sociais para atualizações.",
+  "sundayText": "Ao domingo descansamos."
+ },
+ "menu": {
+  "items": [
+   {
+    "label": "Início",
+    "to": "/",
+    "visible": true
+   },
+   {
+    "label": "Serviços",
+    "to": "/servicos",
+    "visible": true
+   },
+   {
+    "label": "Projetos",
+    "to": "/projetos",
+    "visible": true
+   },
+   {
+    "label": "Galeria",
+    "to": "/galeria",
+    "visible": true
+   },
+   {
+    "label": "Equipa",
+    "to": "/treinadores",
+    "visible": true
+   },
+   {
+    "label": "Parcerias",
+    "to": "/parcerias",
+    "visible": true
+   },
+   {
+    "label": "Loja",
+    "to": "/loja",
+    "visible": true
+   },
+   {
+    "label": "Notícias",
+    "to": "/noticias",
+    "visible": true
+   },
+   {
+    "label": "Contactos",
+    "to": "/contactos",
+    "visible": true
+   }
+  ],
+  "cta": "Aula grátis"
+ },
+ "alert": {
+  "enabled": true,
+  "text": "Aula experimental gratuita — marca já a tua!",
+  "cta": "Marcar",
+  "url": ""
+ },
+ "popup": {
+  "enabled": true,
+  "id": "adesao-2025-11",
+  "eyebrow": "Campanha limitada",
+  "title": "Campanha de adesão",
+  "highlight": "Últimas vagas!",
+  "text": "Adere já. Deixa os teus dados e aguarda o nosso contacto — ou não percas tempo e passa na receção do ginásio.",
+  "cta": "Deixar os meus dados",
+  "subject": "Campanha de adesão",
+  "image": "",
+  "start": "",
+  "end": ""
+ },
+ "home": {
+  "titleLine1": "Faz da preguiça",
+  "titleLine2": "a tua",
+  "titleHighlight": "maior força",
+  "titleLine3": "e junta-te a nós!",
+  "lead": "O primeiro passo já deste: chegaste ao Vila Plus. Aqui a tua energia ganha vida e os teus objetivos tornam-se possíveis. Agora só falta calçar as sapatilhas.",
+  "ctaPrimary": "Inscreve-te já",
+  "ctaSecondary": "Explorar serviços",
+  "plates": [
+   {
+    "video": "/assets/hero/2.mp4",
+    "image": "/assets/hero/2.webp"
+   },
+   {
+    "video": "/assets/hero/1.mp4",
+    "image": "/assets/hero/1.webp"
+   },
+   {
+    "video": "/assets/hero/3.mp4",
+    "image": "/assets/hero/3.webp"
+   },
+   {
+    "video": "/assets/hero/4.mp4",
+    "image": "/assets/hero/4.webp"
+   },
+   {
+    "video": "",
+    "image": "/assets/zumpi/b48ce292-f13d-4a5e-94cc-da966df0a50c.jpg"
+   },
+   {
+    "video": "",
+    "image": "/assets/zumpi/49712be2-0060-4ebb-b513-974be4631c1f.jpg"
+   },
+   {
+    "video": "",
+    "image": "/assets/zumpi/a06b9b7b-c46e-4ec1-977b-fee7fe565344.jpg"
+   },
+   {
+    "video": "",
+    "image": "/assets/zumpi/237ea699-109a-4ed8-a45b-4e39173de3b6.jpg"
+   }
+  ],
+  "sections": [
+   {
+    "id": "services",
+    "visible": true
+   },
+   {
+    "id": "about",
+    "visible": true
+   },
+   {
+    "id": "hours",
+    "visible": true
+   },
+   {
+    "id": "team",
+    "visible": true
+   },
+   {
+    "id": "contact",
+    "visible": true
+   }
+  ],
+  "servicesTitle": "Serviços",
+  "servicesLead": "Descobre os nossos serviços e encontra o caminho ideal para atingires os teus objetivos.",
+  "servicesLink": "Ver todos os serviços",
+  "servicesCards": [
+   {
+    "category": "personal",
+    "title": "Treino Personalizado",
+    "text": "Cada pessoa é única. O teu treino também.",
+    "photo": "/assets/_posters/1.jpg"
+   },
+   {
+    "category": "aulas",
+    "title": "Aulas de Grupo",
+    "text": "Kickboxing, Pilates Clínico, Zumba, Circuito, Step, Funcional, HIIT, Aeróbica e GAP.",
+    "photo": "/assets/zumpi/de420076-c555-4eda-85db-f7947fe5cdbb.jpg"
+   },
+   {
+    "category": "musculacao",
+    "title": "Musculação",
+    "text": "Constrói força, define objetivos, supera-te todos os dias.",
+    "photo": "/assets/zumpi/b48ce292-f13d-4a5e-94cc-da966df0a50c.jpg"
+   },
+   {
+    "category": "fisioterapia",
+    "title": "Fisioterapia",
+    "text": "Tratamentos específicos a pensar no teu bem-estar.",
+    "photo": "/assets/_posters/servicos/fisio.jpg"
+   },
+   {
+    "category": "nutricao",
+    "title": "Nutrição",
+    "text": "Transforma a tua alimentação, transforma o teu corpo.",
+    "photo": "/assets/nutricao/6929aa3c-8065-4960-8eaa-b61a6ae2a2ac.jpg"
+   },
+   {
+    "category": "online",
+    "title": "Acompanhamento Online",
+    "text": "Planos de treino e orientação nutricional à distância.",
+    "photo": "/assets/zumpi/2f13da4e-f434-406d-a398-17af186a753b.jpg"
+   },
+   {
+    "category": "aulas",
+    "title": "Pilates Clínico",
+    "text": "Postura, core e prevenção de lesões, com acompanhamento profissional.",
+    "photo": "/assets/zumpi/c88d69c7-674d-4efb-aacc-372fdf46a705.jpg"
+   },
+   {
+    "category": "domicilio",
+    "title": "Treino ao Domicílio",
+    "text": "O personal trainer vai até tua casa, com o plano certo para ti.",
+    "photo": "/assets/zumpi/c89ca5bd-c410-4176-94c7-b30b6986bd7f.jpg"
+   }
+  ],
+  "statement": "Espaço onde o corpo [1] ganha força, a mente [2] encontra equilíbrio e a comunidade [3] cresce unida.",
+  "statementPhotos": [
+   "/assets/zumpi/c847bc0b-4af4-468d-a642-6a195f64105f.jpg",
+   "/assets/zumpi/c88d69c7-674d-4efb-aacc-372fdf46a705.jpg",
+   "/assets/projetos/poe-te-a-bulir/1.jpg"
+  ],
+  "storyTitle": "A nossa história",
+  "story1": "O Vila Plus nasceu em {ano} com um propósito claro: inspirar a comunidade a adotar hábitos de vida mais saudáveis e comprovar o impacto positivo do exercício físico.",
+  "story2": "Mais do que máquinas ou treinos, somos feitos de pessoas, de energia e de partilha. O que nos distingue é a proximidade com cada membro, a paixão genuína pelo exercício físico e a motivação constante para superar limites.",
+  "storyLink": "Os nossos projetos",
+  "hoursTitle": "Horários",
+  "teamTitle": "Treinadores",
+  "teamLead": "No Vila Plus, contamos com uma equipa multidisciplinar de treinadores, fisioterapeutas e nutricionistas dedicados ao teu sucesso.",
+  "teamLink": "Conhece toda a equipa",
+  "contactTitle": "Contactos",
+  "contactLead": "Estamos à tua disposição para qualquer questão ou marcação.",
+  "seoTitle": "Vila Plus — Ginásio em Vila Caiz",
+  "seoDescription": "Ginásio em Vila Caiz com treino personalizado, musculação, aulas de grupo, fisioterapia e nutrição. Sem fidelização — marca já a tua aula experimental gratuita.",
+  "seoImage": ""
+ },
+ "pages": {
+  "servicos": {
+   "title": "Transformamos objetivos em realidade",
+   "lead": "Do treino personalizado às aulas de grupo, da fisioterapia à nutrição — tudo o que precisas para te sentires melhor.",
+   "image": "/assets/zumpi/7a9696fc-7517-4cac-988e-d9dc46e0146e.jpg",
+   "focus": "50% 50%",
+   "seoTitle": "Serviços",
+   "seoDescription": "Treino personalizado, musculação, aulas de grupo (Pilates Clínico, Zumba, HIIT, Kickboxing…), fisioterapia, nutrição, treino online e ao domicílio. Vê os horários das aulas.",
+   "seoImage": "/assets/zumpi/7a9696fc-7517-4cac-988e-d9dc46e0146e.jpg"
+  },
+  "projetos": {
+   "title": "Os nossos projetos",
+   "lead": "Conhece as iniciativas que fazem do Vila Plus muito mais do que um ginásio.",
+   "image": "/assets/projetos/team-building/1.jpg",
+   "focus": "50% 35%",
+   "seoTitle": "Projetos",
+   "seoDescription": "Off Season, Programa 55+, Põe-te a Bulir e Team Building — as iniciativas que fazem do Vila Plus muito mais do que um ginásio.",
+   "seoImage": "/assets/projetos/off-season/1.jpg"
+  },
+  "galeria": {
+   "title": "Momentos Vila Plus",
+   "lead": "Álbuns de fotos e vídeos: instalações, aulas, eventos e a nossa comunidade.",
+   "image": "/assets/pico/4af96520-344f-46c7-97db-831e8ad4b906.jpg",
+   "focus": "50% 60%",
+   "seoTitle": "Galeria",
+   "seoDescription": "Fotos e vídeos do Vila Plus: aulas, eventos, caminhadas e a nossa comunidade.",
+   "seoImage": "/assets/_thumbs/jantar_natal/IMG_8014.webp"
+  },
+  "treinadores": {
+   "title": "A nossa equipa",
+   "lead": "Uma equipa de especialistas pronta para te ajudar a atingir os teus objetivos.",
+   "image": "/assets/gym-old.jpg",
+   "focus": "50% 30%",
+   "seoTitle": "Equipa",
+   "seoDescription": "Conhece os personal trainers, fisioterapeutas e a nutricionista do Vila Plus — e candidata-te para fazer parte da equipa.",
+   "seoImage": "/assets/gym-old.jpg"
+  },
+  "parcerias": {
+   "title": "Parcerias Vila Plus",
+   "lead": "Criámos ligações a pensar em ti. Torna-te sócio Vila Plus e aproveita os descontos.",
+   "image": "/assets/projetos/poe-te-a-bulir/3.jpg",
+   "focus": "50% 50%",
+   "seoTitle": "Parcerias",
+   "seoDescription": "Parceiros do Vila Plus e descontos exclusivos para sócios (Prozis, Inside Box e mais). Junta a tua marca ao Vila Plus.",
+   "seoImage": "/assets/projetos/poe-te-a-bulir/3.jpg"
+  },
+  "loja": {
+   "title": "Loja Vila Plus",
+   "lead": "Encontra tudo o que precisas para o teu treino e recuperação. Temos sempre promoções ativas — ao finalizares, avisamos-te de todas as ofertas.",
+   "image": "/assets/shop/toalha.jpg",
+   "focus": "50% 50%",
+   "seoTitle": "Loja",
+   "seoDescription": "Vestuário, acessórios e suplementos Vila Plus. Faz a tua encomenda e levanta no ginásio.",
+   "seoImage": "/assets/shop/camisola.jpg"
+  },
+  "noticias": {
+   "title": "Notícias e atualizações",
+   "lead": "Novidades do Vila Plus: campanhas, eventos e tudo o que se passa no ginásio e na comunidade.",
+   "image": "/assets/inauguracao/0bfdc6bc-d98f-4491-b738-615dd6fb7dd2.jpg",
+   "focus": "50% 40%",
+   "seoTitle": "Notícias",
+   "seoDescription": "Campanhas, eventos e novidades do Vila Plus.",
+   "seoImage": "/assets/inauguracao/0bfdc6bc-d98f-4491-b738-615dd6fb7dd2.jpg"
+  },
+  "contactos": {
+   "title": "Estamos aqui para ajudar",
+   "lead": "Escolhe a melhor forma de entrar em contacto connosco — ou passa pela receção.",
+   "image": "/assets/zumpi/2f13da4e-f434-406d-a398-17af186a753b.jpg",
+   "focus": "50% 50%",
+   "seoTitle": "Contactos",
+   "seoDescription": "Telefone, WhatsApp, email e localização do Vila Plus em Vila Caiz. Perguntas frequentes e formulário de contacto.",
+   "seoImage": "/assets/zumpi/2f13da4e-f434-406d-a398-17af186a753b.jpg"
+  }
+ },
+ "services": {
+  "items": [
+   {
+    "id": "treino-personalizado",
+    "title": "Treino Personalizado",
+    "category": "personal",
+    "image": "/assets/zumpi/f8d74aa8-49a7-4adc-857e-b370d68c7dde.jpg",
+    "summary": "No Vila Plus, o treino é feito à tua medida. Cada exercício, cada série e cada desafio é pensado para te ajudar a alcançar os teus objetivos de forma segura e eficiente. Com o acompanhamento de um personal trainer, vais mais longe do que alguma vez imaginaste.",
+    "details": "Sessões de 60 minutos focadas nos teus objetivos (força, hipertrofia, perda de gordura ou performance). Avaliação inicial incluída, com reavaliações mensais.",
+    "benefitsLabel": "Vantagens",
+    "benefits": [
+     "Planos 100% personalizados",
+     "Acompanhamento individualizado",
+     "Adaptado às tuas necessidades e objetivos",
+     "Evolução segura e eficaz"
+    ],
+    "includes": "Disponibilidade completa para marcação de treinos. Água e toalha de treino. Avaliações físicas gratuitas. Descontos na nutrição e fisioterapia.",
+    "duration": "Sessões de 1 hora",
+    "media": [
+     {
+      "type": "video",
+      "src": "/assets/1.mp4",
+      "alt": "Sessão de treino personalizado"
+     },
+     {
+      "type": "video",
+      "src": "/assets/4.mp4",
+      "alt": "Sessão de treino personalizado"
+     },
+     {
+      "type": "video",
+      "src": "/assets/5.mp4",
+      "alt": "Sessão de treino personalizado"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "treino-personalizado-duo",
+    "title": "Treino Personalizado Duo",
+    "category": "personal",
+    "image": "/assets/_posters/3.jpg",
+    "summary": "O treino é feito à tua medida e à do teu parceiro. Cada exercício, cada série e cada desafio é pensado para vos ajudar a alcançar os vossos objetivos de forma segura e eficiente. Com o acompanhamento de um personal trainer, vão mais longe do que alguma vez imaginaram.",
+    "details": "Sessões de 60 minutos focadas nos vossos objetivos (força, hipertrofia, perda de gordura ou performance). Avaliação inicial incluída, com reavaliações mensais.",
+    "benefitsLabel": "Vantagens",
+    "benefits": [
+     "Planos 100% personalizados",
+     "Motivação redobrada",
+     "Adaptado às vossas necessidades e objetivos",
+     "Partilha para maximizar resultados"
+    ],
+    "includes": "Disponibilidade completa para marcação de treinos. Água e toalha de treino. Avaliações físicas gratuitas. Descontos na nutrição e fisioterapia.",
+    "duration": "Sessões de 1 hora",
+    "media": [
+     {
+      "type": "video",
+      "src": "/assets/1.mp4",
+      "alt": "Sessão de treino personalizado"
+     },
+     {
+      "type": "video",
+      "src": "/assets/4.mp4",
+      "alt": "Sessão de treino personalizado"
+     },
+     {
+      "type": "video",
+      "src": "/assets/5.mp4",
+      "alt": "Sessão de treino personalizado"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "kickboxing",
+    "title": "Kickboxing",
+    "category": "aulas",
+    "image": "/assets/_posters/servicos/kick.jpg",
+    "summary": "Aula energética que combina movimentos de combate com treino cardiovascular. Trabalhas força, resistência, coordenação e agilidade, enquanto libertas o stress. Disponível aos sábados.",
+    "details": "Técnicas básicas de golpe, combinações com saco e trabalho de pés. Intensidades adaptadas por nível, com foco na técnica e segurança.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Força e resistência",
+     "Coordenação e agilidade",
+     "Queima calórica elevada",
+     "Libertação de stress"
+    ],
+    "includes": "Acesso a todas as aulas de grupo. Variedade de modalidades. Ambiente motivador. Instrutores certificados.",
+    "duration": "Aulas de 45 min",
+    "media": [
+     {
+      "type": "video",
+      "src": "/assets/servicos/kick.mp4",
+      "alt": "Aula de Kickboxing"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "pilates-clinico",
+    "title": "Pilates Clínico",
+    "category": "aulas",
+    "image": "/assets/zumpi/c88d69c7-674d-4efb-aacc-372fdf46a705.jpg",
+    "summary": "Focado na reabilitação e prevenção de lesões, melhora a postura, a força do core (zona abdominal) e a flexibilidade, sempre com acompanhamento profissional.",
+    "details": "Exercícios controlados com foco em respiração, ativação do core e mobilidade. Aulas em pequenos grupos para correção próxima e adaptações em caso de dor.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Reabilitação e prevenção",
+     "Postura e core",
+     "Flexibilidade",
+     "Acompanhamento profissional"
+    ],
+    "includes": "Acesso a todas as aulas de grupo. Variedade de modalidades. Ambiente motivador. Instrutores certificados.",
+    "duration": "Aulas de 45 min",
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/zumpi/c88d69c7-674d-4efb-aacc-372fdf46a705.jpg",
+      "alt": "Pilates no tapete"
+     },
+     {
+      "type": "video",
+      "src": "/assets/servicos/pilates.mp4",
+      "alt": "Aula de Pilates Clínico"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "zumba",
+    "title": "Zumba",
+    "category": "aulas",
+    "image": "/assets/zumpi/2dca591e-c68a-45f0-ba8d-2071e0fb4509.jpg",
+    "summary": "Diverte-te com ritmo de dança! Queima calorias, melhora a coordenação e garante energia positiva a cada aula.",
+    "details": "Diverte-te com ritmo de dança! Queima calorias, melhora a coordenação e garante energia positiva a cada aula.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Queima calórica",
+     "Coordenação e ritmo",
+     "Boa disposição"
+    ],
+    "includes": "Acesso a todas as aulas de grupo. Variedade de modalidades. Ambiente motivador. Instrutores certificados.",
+    "duration": "Aulas de 45 min",
+    "media": [],
+    "visible": true
+   },
+   {
+    "id": "step",
+    "title": "Step",
+    "category": "aulas",
+    "image": "/assets/_posters/servicos/gap.jpg",
+    "summary": "Aula de cardio com exercícios no step, ideal para tonificar pernas e glúteos enquanto aumentas a resistência.",
+    "details": "Aula de cardio com exercícios no step, ideal para tonificar pernas e glúteos enquanto aumentas a resistência.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Resistência cardiovascular",
+     "Tonificação de pernas e glúteos"
+    ],
+    "includes": "Acesso a todas as aulas de grupo. Variedade de modalidades. Ambiente motivador. Instrutores certificados.",
+    "duration": "Aulas de 45 min",
+    "media": [],
+    "visible": true
+   },
+   {
+    "id": "circuito",
+    "title": "Circuito",
+    "category": "aulas",
+    "image": "/assets/zumpi/c847bc0b-4af4-468d-a642-6a195f64105f.jpg",
+    "summary": "Treino dinâmico que combina força e cardio em estações. Mantém o ritmo elevado e trabalha todo o corpo de forma equilibrada.",
+    "details": "Treino dinâmico que combina força e cardio em estações. Mantém o ritmo elevado e trabalha todo o corpo de forma equilibrada.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Corpo inteiro",
+     "Força + cardio",
+     "Ritmo elevado"
+    ],
+    "includes": "Acesso a todas as aulas de grupo. Variedade de modalidades. Ambiente motivador. Instrutores certificados.",
+    "duration": "Aulas de 45 min",
+    "media": [],
+    "visible": true
+   },
+   {
+    "id": "funcional",
+    "title": "Treino Funcional",
+    "category": "aulas",
+    "image": "/assets/zumpi/a7a1e0c4-43d2-4789-9f41-a4ae6459f5e7.jpg",
+    "summary": "Exercícios que fortalecem os músculos e melhoram os movimentos do dia-a-dia, aumentando a resistência, o equilíbrio e a flexibilidade.",
+    "details": "Exercícios que fortalecem os músculos e melhoram os movimentos do dia-a-dia, aumentando a resistência, o equilíbrio e a flexibilidade.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Força funcional",
+     "Equilíbrio e mobilidade",
+     "Resistência"
+    ],
+    "includes": "Acesso a todas as aulas de grupo. Variedade de modalidades. Ambiente motivador. Instrutores certificados.",
+    "duration": "Aulas de 45 min",
+    "media": [],
+    "visible": true
+   },
+   {
+    "id": "hiit",
+    "title": "HIIT",
+    "category": "aulas",
+    "image": "/assets/_posters/6.jpg",
+    "summary": "Treino intervalado de alta intensidade com recuperações curtas — perfeito para queimar calorias e aumentar a capacidade cardiovascular.",
+    "details": "Treino intervalado de alta intensidade com recuperações curtas — perfeito para queimar calorias e aumentar a capacidade cardiovascular.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Grande gasto calórico",
+     "Eficiência de tempo",
+     "Capacidade cardiovascular"
+    ],
+    "includes": "Acesso a todas as aulas de grupo. Variedade de modalidades. Ambiente motivador. Instrutores certificados.",
+    "duration": "Aulas de 45 min",
+    "media": [],
+    "visible": true
+   },
+   {
+    "id": "aerobica",
+    "title": "Aeróbica",
+    "category": "aulas",
+    "image": "/assets/_posters/servicos/aero.jpg",
+    "summary": "Aula de cardio que combina movimentos rítmicos para melhorar a resistência, a coordenação e a saúde cardiovascular.",
+    "details": "Aula de cardio que combina movimentos rítmicos para melhorar a resistência, a coordenação e a saúde cardiovascular.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Resistência e coordenação",
+     "Saúde cardiovascular"
+    ],
+    "includes": "Acesso a todas as aulas de grupo. Variedade de modalidades. Ambiente motivador. Instrutores certificados.",
+    "duration": "Aulas de 45 min",
+    "media": [
+     {
+      "type": "video",
+      "src": "/assets/servicos/aero.mp4",
+      "alt": "Aula de Aeróbica"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "gap",
+    "title": "GAP (Glúteos, Abdominais e Pernas)",
+    "category": "aulas",
+    "image": "/assets/zumpi/f5fd6eab-2b74-4d02-a469-f098d3bf29a2.jpg",
+    "summary": "Focado em tonificar glúteos, abdominais e pernas. Aumenta a força e promove uma definição muscular visível e equilibrada.",
+    "details": "Focado em tonificar glúteos, abdominais e pernas. Aumenta a força e promove uma definição muscular visível e equilibrada.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Tonificação localizada",
+     "Força muscular",
+     "Definição equilibrada"
+    ],
+    "includes": "Acesso a todas as aulas de grupo. Variedade de modalidades. Ambiente motivador. Instrutores certificados.",
+    "duration": "Aulas de 45 min",
+    "media": [
+     {
+      "type": "video",
+      "src": "/assets/servicos/gap.mp4",
+      "alt": "Aula de GAP"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "musculacao",
+    "title": "Musculação",
+    "category": "musculacao",
+    "image": "/assets/zumpi/b48ce292-f13d-4a5e-94cc-da966df0a50c.jpg",
+    "summary": "Cada treino de musculação é pensado para ti. Combinamos exercícios com pesos e equipamentos para aumentar força, tonificar músculos e melhorar a tua resistência, sempre adaptado ao teu nível e objetivos.",
+    "details": "Plano adaptado (full-body, push/pull/legs ou upper/lower) com progressão semanal. Técnicos disponíveis para correção e adaptações. Registo de cargas e evolução.",
+    "benefitsLabel": "Benefícios",
+    "benefits": [
+     "Força e massa muscular",
+     "Tonificação",
+     "Mais resistência",
+     "Equipamentos modernos"
+    ],
+    "includes": "Acesso à zona de musculação. Equipamentos modernos. Orientação inicial. Planos de treino adaptados.",
+    "duration": "Treino livre, no teu horário",
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/zumpi/b48ce292-f13d-4a5e-94cc-da966df0a50c.jpg",
+      "alt": "Zona de musculação"
+     },
+     {
+      "type": "video",
+      "src": "/assets/1.mp4",
+      "alt": "Treino de musculação"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "fisioterapia",
+    "title": "Fisioterapia",
+    "category": "fisioterapia",
+    "image": "/assets/_posters/servicos/fisio.jpg",
+    "summary": "Cuidamos de ti de forma única. Seja para recuperar de uma lesão, melhorar o bem-estar ou o contorno corporal, temos fisioterapia, pressoterapia, drenagem linfática, crioterapia, cavitação, radiofrequência, HIFU e massagens relaxantes ou modeladoras.",
+    "details": "Avaliação funcional, plano terapêutico individualizado e educação para o movimento. Técnicas manuais, exercício terapêutico e equipamentos específicos quando indicado.",
+    "benefitsLabel": "Serviços",
+    "benefits": [
+     "Reabilitação",
+     "Pressoterapia e drenagem",
+     "Tratamentos estéticos",
+     "Massagens especializadas"
+    ],
+    "includes": "Avaliação funcional. Plano terapêutico individualizado. Técnicas manuais e exercício terapêutico. Acompanhamento especializado.",
+    "duration": "Sessões de 1 hora",
+    "media": [
+     {
+      "type": "video",
+      "src": "/assets/servicos/fisio.mp4",
+      "alt": "Sessão de fisioterapia"
+     },
+     {
+      "type": "video",
+      "src": "/assets/servicos/fisio2.mp4",
+      "alt": "Tratamento de fisioterapia"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "nutricao",
+    "title": "Nutrição",
+    "category": "nutricao",
+    "image": "/assets/nutricao/6929aa3c-8065-4960-8eaa-b61a6ae2a2ac.jpg",
+    "summary": "A nossa nutricionista cria planos personalizados para te ajudar a atingir os teus objetivos. Com acompanhamento dedicado, vais ganhar vitalidade, saúde e resultados concretos, adaptados ao teu estilo de vida.",
+    "details": "Consulta inicial com avaliação de hábitos, restrições e objetivos. Plano prático com alternativas e receitas simples. Acompanhamento e ajustes quinzenais ou mensais.",
+    "benefitsLabel": "Vantagens",
+    "benefits": [
+     "Planos personalizados",
+     "Ajuste ao teu estilo de vida",
+     "Resultados mensuráveis"
+    ],
+    "includes": "Consulta nutricional completa. Plano alimentar personalizado. Acompanhamento e ajustes. Educação alimentar.",
+    "duration": "Consultas com acompanhamento regular",
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/servicos/nutri1.jpg",
+      "alt": "Testemunho de nutrição"
+     },
+     {
+      "type": "image",
+      "src": "/assets/servicos/nutri2.jpg",
+      "alt": "Testemunho de nutrição"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "acompanhamento-online",
+    "title": "Acompanhamento Online",
+    "category": "online",
+    "image": "/assets/zumpi/2f13da4e-f434-406d-a398-17af186a753b.jpg",
+    "summary": "Treina com orientação profissional onde estiveres. Recebe planos, acompanha a evolução e fala com a equipa por app ou WhatsApp.",
+    "details": "Integração por app para receber planos, vídeos de execução e chat com a equipa. Ajustes semanais conforme feedback e disponibilidade de material (ginásio ou casa).",
+    "benefitsLabel": "Opções",
+    "benefits": [
+     "App com planos de treino",
+     "Planos de treino + plano alimentar",
+     "Treino personalizado online",
+     "Treino personalizado online + plano alimentar"
+    ],
+    "includes": "Planos de treino via app. Vídeos de execução. Acompanhamento remoto. Chat com a equipa.",
+    "duration": "Ajustado ao teu objetivo",
+    "media": [],
+    "visible": true
+   },
+   {
+    "id": "treino-ao-domicilio",
+    "title": "Treino ao Domicílio",
+    "category": "domicilio",
+    "image": "/assets/zumpi/c89ca5bd-c410-4176-94c7-b30b6986bd7f.jpg",
+    "summary": "Queres treinar no conforto da tua casa e precisas de um profissional para te ajudar a alcançar os teus objetivos? Fala connosco.",
+    "details": "O personal trainer vai até tua casa com o plano certo para ti. Adaptamos o treino ao espaço e ao material disponível (do peso do corpo a halteres, elásticos, kettlebells, etc.), com acompanhamento próximo para garantir segurança, progressão e resultados.",
+    "benefitsLabel": "Indicado para quem",
+    "benefits": [
+     "Tem equipamento e precisa de um profissional para orientar",
+     "Prefere treinar de forma privada, no seu espaço",
+     "Quer evitar deslocações e ser mais consistente",
+     "Tem mobilidade reduzida"
+    ],
+    "includes": "Personal trainer em casa. Treino adaptado ao espaço. Ajustes semanais. Acompanhamento contínuo.",
+    "duration": "Sessões de 1 hora",
+    "media": [],
+    "visible": true
+   }
+  ]
+ },
+ "servicesPage": {
+  "categories": [
+   {
+    "id": "personal",
+    "label": "Treino Personalizado"
+   },
+   {
+    "id": "aulas",
+    "label": "Aulas de Grupo"
+   },
+   {
+    "id": "musculacao",
+    "label": "Musculação"
+   },
+   {
+    "id": "fisioterapia",
+    "label": "Fisioterapia"
+   },
+   {
+    "id": "nutricao",
+    "label": "Nutrição"
+   },
+   {
+    "id": "online",
+    "label": "Online"
+   },
+   {
+    "id": "domicilio",
+    "label": "Domicílio"
+   }
+  ],
+  "catalogTitle": "Explora os nossos serviços",
+  "catalogLead": "Seleciona uma categoria para filtrar.",
+  "groupTitle": "Aulas de Grupo",
+  "groupImage": "/assets/zumpi/de420076-c555-4eda-85db-f7947fe5cdbb.jpg",
+  "groupText": "Um mix de energia e motivação: Kickboxing, Pilates Clínico, Zumba, Step, Circuito, Treino Funcional, HIIT, Aeróbica e GAP.",
+  "plansTitle1": "Sem fidelização.",
+  "plansTitle2": "Com opções para todos.",
+  "plansText1": "Temos vários planos de mensalidade, em função da frequência semanal e do tipo de treino. Existe a opção de anuidade para quem prefere um compromisso mais longo e vantajoso.",
+  "plansText2": "Mais do que tabelas fixas, no Vila Plus os preços são personalizados — tal como o acompanhamento que oferecemos.",
+  "plans": [
+   {
+    "title": "Treino livre ou aulas de grupo",
+    "text": "1x, 2x, 3x por semana ou ilimitado.",
+    "price": ""
+   },
+   {
+    "title": "Treino personalizado",
+    "text": "Individual ou duo, avulso ou em packs de sessões (mais económicos).",
+    "price": ""
+   },
+   {
+    "title": "Treino online ou ao domicílio",
+    "text": "Conforme os serviços contratados.",
+    "price": ""
+   }
+  ],
+  "discountsTitle": "Somos um projeto de inclusão, a pensar na comunidade",
+  "discounts": [
+   {
+    "label": "Sócios e jogadores do GCD Vila Caiz",
+    "value": "-10%"
+   },
+   {
+    "label": "+60 anos e estudantes",
+    "value": "-20%"
+   },
+   {
+    "label": "Casal",
+    "value": "-10%"
+   }
+  ],
+  "plansCta": "O ideal é conversarmos para encontrar a melhor opção para ti. Agenda um treino experimental gratuito, sem compromisso — explicamos-te tudo.",
+  "whyTitle": "Porque escolher o Vila Plus",
+  "why": [
+   {
+    "title": "Profissionais certificados",
+    "text": "Equipa multidisciplinar com formação especializada e experiência comprovada."
+   },
+   {
+    "title": "Equipamentos modernos",
+    "text": "Máquinas de última geração e ambiente climatizado para o teu conforto."
+   },
+   {
+    "title": "Acompanhamento personalizado",
+    "text": "Planos adaptados às tuas necessidades e objetivos pessoais."
+   }
+  ],
+  "timetableTitle": "Horários das aulas de grupo",
+  "timetableLead": "Consulta os horários e planeia os teus treinos. As aulas requerem marcação.",
+  "timetableNote": "Os horários estão sujeitos a alterações — confirma sempre na receção."
+ },
+ "quiz": {
+  "enabled": true,
+  "title": "Qual o serviço ideal para ti?",
+  "lead": "Responde a 3 perguntas rápidas e recebe recomendações personalizadas.",
+  "steps": [
+   {
+    "key": "goal",
+    "question": "Qual é o teu objetivo?",
+    "options": [
+     {
+      "value": "perder-peso",
+      "label": "Perder peso"
+     },
+     {
+      "value": "ganhar-massa",
+      "label": "Ganhar massa muscular"
+     },
+     {
+      "value": "bem-estar",
+      "label": "Saúde e bem-estar"
+     },
+     {
+      "value": "reabilitacao",
+      "label": "Reabilitação"
+     }
+    ]
+   },
+   {
+    "key": "format",
+    "question": "Como preferes treinar?",
+    "options": [
+     {
+      "value": "sozinho",
+      "label": "Sozinho"
+     },
+     {
+      "value": "parceiro",
+      "label": "Com um parceiro"
+     },
+     {
+      "value": "grupo",
+      "label": "Em grupo"
+     }
+    ]
+   },
+   {
+    "key": "focus",
+    "question": "Dás preferência a que tipo de treino?",
+    "options": [
+     {
+      "value": "inferiores",
+      "label": "Pernas e glúteos"
+     },
+     {
+      "value": "superiores",
+      "label": "Parte superior"
+     },
+     {
+      "value": "abdominais",
+      "label": "Abdominais e core"
+     },
+     {
+      "value": "geral",
+      "label": "Corpo inteiro"
+     }
+    ]
+   }
+  ],
+  "results": [
+   {
+    "id": "treino-personalizado",
+    "label": "Treino Personalizado",
+    "category": "personal"
+   },
+   {
+    "id": "musculacao",
+    "label": "Musculação",
+    "category": "musculacao"
+   },
+   {
+    "id": "nutricao",
+    "label": "Nutrição",
+    "category": "nutricao"
+   },
+   {
+    "id": "treino-personalizado-duo",
+    "label": "Treino Personalizado Duo",
+    "category": "personal"
+   },
+   {
+    "id": "gap",
+    "label": "GAP",
+    "category": "aulas"
+   },
+   {
+    "id": "step",
+    "label": "Step",
+    "category": "aulas"
+   },
+   {
+    "id": "aerobica",
+    "label": "Aeróbica",
+    "category": "aulas"
+   },
+   {
+    "id": "hiit",
+    "label": "HIIT",
+    "category": "aulas"
+   },
+   {
+    "id": "treino-funcional",
+    "label": "Treino Funcional",
+    "category": "aulas"
+   },
+   {
+    "id": "circuito",
+    "label": "Circuito",
+    "category": "aulas"
+   },
+   {
+    "id": "kickboxing",
+    "label": "Kickboxing",
+    "category": "aulas"
+   },
+   {
+    "id": "pilates-clinico",
+    "label": "Pilates Clínico",
+    "category": "aulas"
+   },
+   {
+    "id": "fisioterapia",
+    "label": "Fisioterapia",
+    "category": "fisioterapia"
+   },
+   {
+    "id": "zumba",
+    "label": "Zumba",
+    "category": "aulas"
+   }
+  ],
+  "rules": {
+   "perder-peso|sozinho|inferiores": [
+    "treino-personalizado",
+    "musculacao",
+    "nutricao"
+   ],
+   "perder-peso|sozinho|superiores": [
+    "treino-personalizado",
+    "musculacao",
+    "nutricao"
+   ],
+   "perder-peso|sozinho|geral": [
+    "treino-personalizado",
+    "musculacao",
+    "nutricao"
+   ],
+   "perder-peso|parceiro|inferiores": [
+    "treino-personalizado-duo",
+    "musculacao",
+    "gap",
+    "step",
+    "aerobica",
+    "hiit",
+    "nutricao"
+   ],
+   "perder-peso|parceiro|superiores": [
+    "treino-personalizado-duo",
+    "musculacao",
+    "treino-funcional",
+    "circuito",
+    "kickboxing",
+    "nutricao"
+   ],
+   "perder-peso|parceiro|geral": [
+    "treino-personalizado-duo",
+    "musculacao",
+    "hiit",
+    "kickboxing",
+    "treino-funcional",
+    "circuito",
+    "nutricao"
+   ],
+   "perder-peso|grupo|inferiores": [
+    "gap",
+    "step",
+    "aerobica",
+    "hiit",
+    "kickboxing",
+    "nutricao"
+   ],
+   "perder-peso|grupo|superiores": [
+    "treino-funcional",
+    "circuito",
+    "kickboxing",
+    "hiit",
+    "nutricao"
+   ],
+   "perder-peso|grupo|geral": [
+    "hiit",
+    "kickboxing",
+    "treino-funcional",
+    "circuito",
+    "nutricao"
+   ],
+   "ganhar-massa|sozinho|inferiores": [
+    "treino-personalizado",
+    "musculacao",
+    "nutricao"
+   ],
+   "ganhar-massa|sozinho|superiores": [
+    "treino-personalizado",
+    "musculacao",
+    "nutricao"
+   ],
+   "ganhar-massa|sozinho|geral": [
+    "treino-personalizado",
+    "musculacao",
+    "nutricao"
+   ],
+   "ganhar-massa|parceiro|inferiores": [
+    "treino-personalizado-duo",
+    "musculacao",
+    "gap",
+    "step",
+    "nutricao"
+   ],
+   "ganhar-massa|parceiro|superiores": [
+    "treino-personalizado-duo",
+    "musculacao",
+    "treino-funcional",
+    "circuito",
+    "nutricao"
+   ],
+   "ganhar-massa|parceiro|geral": [
+    "treino-personalizado-duo",
+    "musculacao",
+    "treino-funcional",
+    "circuito",
+    "nutricao"
+   ],
+   "ganhar-massa|grupo|inferiores": [
+    "gap",
+    "step",
+    "nutricao"
+   ],
+   "ganhar-massa|grupo|superiores": [
+    "treino-funcional",
+    "circuito",
+    "nutricao"
+   ],
+   "ganhar-massa|grupo|geral": [
+    "treino-funcional",
+    "circuito",
+    "nutricao"
+   ],
+   "bem-estar|sozinho|inferiores": [
+    "treino-personalizado",
+    "pilates-clinico",
+    "musculacao",
+    "nutricao",
+    "fisioterapia"
+   ],
+   "bem-estar|sozinho|superiores": [
+    "treino-personalizado",
+    "pilates-clinico",
+    "musculacao",
+    "nutricao",
+    "fisioterapia"
+   ],
+   "bem-estar|sozinho|geral": [
+    "treino-personalizado",
+    "pilates-clinico",
+    "musculacao",
+    "nutricao",
+    "fisioterapia"
+   ],
+   "bem-estar|parceiro|inferiores": [
+    "treino-personalizado-duo",
+    "musculacao",
+    "pilates-clinico",
+    "gap",
+    "step",
+    "nutricao",
+    "fisioterapia"
+   ],
+   "bem-estar|parceiro|superiores": [
+    "treino-personalizado-duo",
+    "musculacao",
+    "pilates-clinico",
+    "treino-funcional",
+    "circuito",
+    "nutricao"
+   ],
+   "bem-estar|parceiro|geral": [
+    "treino-personalizado-duo",
+    "musculacao",
+    "pilates-clinico",
+    "treino-funcional",
+    "circuito",
+    "nutricao",
+    "fisioterapia"
+   ],
+   "bem-estar|grupo|inferiores": [
+    "pilates-clinico",
+    "gap",
+    "step",
+    "zumba",
+    "nutricao",
+    "fisioterapia"
+   ],
+   "bem-estar|grupo|superiores": [
+    "pilates-clinico",
+    "treino-funcional",
+    "circuito",
+    "nutricao",
+    "fisioterapia"
+   ],
+   "bem-estar|grupo|geral": [
+    "pilates-clinico",
+    "treino-funcional",
+    "circuito",
+    "zumba",
+    "nutricao",
+    "fisioterapia"
+   ],
+   "reabilitacao|sozinho|inferiores": [
+    "fisioterapia",
+    "treino-personalizado",
+    "musculacao",
+    "nutricao"
+   ],
+   "reabilitacao|sozinho|superiores": [
+    "fisioterapia",
+    "treino-personalizado",
+    "musculacao",
+    "nutricao"
+   ],
+   "reabilitacao|sozinho|geral": [
+    "fisioterapia",
+    "treino-personalizado",
+    "musculacao",
+    "nutricao"
+   ],
+   "reabilitacao|parceiro|inferiores": [
+    "fisioterapia",
+    "treino-personalizado-duo",
+    "musculacao",
+    "pilates-clinico",
+    "nutricao"
+   ],
+   "reabilitacao|parceiro|superiores": [
+    "fisioterapia",
+    "treino-personalizado-duo",
+    "musculacao",
+    "pilates-clinico",
+    "nutricao"
+   ],
+   "reabilitacao|parceiro|geral": [
+    "fisioterapia",
+    "treino-personalizado-duo",
+    "musculacao",
+    "pilates-clinico",
+    "nutricao"
+   ],
+   "reabilitacao|grupo|inferiores": [
+    "fisioterapia",
+    "pilates-clinico",
+    "treino-funcional",
+    "nutricao"
+   ],
+   "reabilitacao|grupo|superiores": [
+    "fisioterapia",
+    "pilates-clinico",
+    "treino-funcional",
+    "nutricao"
+   ],
+   "reabilitacao|grupo|geral": [
+    "fisioterapia",
+    "pilates-clinico",
+    "treino-funcional",
+    "nutricao"
+   ]
+  }
+ },
+ "classes": {
+  "items": [
+   {
+    "day": 1,
+    "start": "09:00",
+    "end": "09:45",
+    "name": "Circuito",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 1,
+    "start": "10:00",
+    "end": "10:45",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 1,
+    "start": "11:00",
+    "end": "11:45",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 1,
+    "start": "17:30",
+    "end": "18:15",
+    "name": "Step",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 1,
+    "start": "18:15",
+    "end": "19:00",
+    "name": "Circuito",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 1,
+    "start": "18:15",
+    "end": "19:00",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 1,
+    "start": "19:30",
+    "end": "20:15",
+    "name": "Gap",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 1,
+    "start": "20:15",
+    "end": "21:00",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 1,
+    "start": "20:15",
+    "end": "21:00",
+    "name": "Treino Funcional",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 2,
+    "start": "07:05",
+    "end": "07:50",
+    "name": "Treino Funcional",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 2,
+    "start": "09:15",
+    "end": "10:00",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 2,
+    "start": "18:15",
+    "end": "19:00",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 2,
+    "start": "18:30",
+    "end": "19:15",
+    "name": "Circuito",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 2,
+    "start": "19:15",
+    "end": "20:00",
+    "name": "HIIT",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 2,
+    "start": "20:15",
+    "end": "21:00",
+    "name": "Upper",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 3,
+    "start": "07:05",
+    "end": "07:50",
+    "name": "Gap",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 3,
+    "start": "09:00",
+    "end": "09:45",
+    "name": "Treino Funcional",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 3,
+    "start": "10:00",
+    "end": "10:45",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 3,
+    "start": "18:15",
+    "end": "19:00",
+    "name": "Gap",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 3,
+    "start": "18:15",
+    "end": "19:00",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 3,
+    "start": "19:15",
+    "end": "20:00",
+    "name": "Zumba",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 3,
+    "start": "20:00",
+    "end": "20:45",
+    "name": "Circuito",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 3,
+    "start": "20:00",
+    "end": "20:45",
+    "name": "Step",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 4,
+    "start": "07:05",
+    "end": "07:50",
+    "name": "Circuito",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 4,
+    "start": "09:15",
+    "end": "10:00",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 4,
+    "start": "18:15",
+    "end": "19:00",
+    "name": "Treino Funcional",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 4,
+    "start": "19:15",
+    "end": "20:00",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 4,
+    "start": "20:15",
+    "end": "21:00",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 5,
+    "start": "07:05",
+    "end": "07:50",
+    "name": "Treino Funcional",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 5,
+    "start": "09:00",
+    "end": "09:45",
+    "name": "Gap",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 5,
+    "start": "10:00",
+    "end": "10:45",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 5,
+    "start": "18:15",
+    "end": "19:00",
+    "name": "Step",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 5,
+    "start": "19:15",
+    "end": "20:00",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 6,
+    "start": "09:15",
+    "end": "10:00",
+    "name": "Circuito",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 6,
+    "start": "10:00",
+    "end": "10:45",
+    "name": "Pilates Clínico",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 6,
+    "start": "11:00",
+    "end": "11:45",
+    "name": "Gap",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   },
+   {
+    "day": 6,
+    "start": "12:00",
+    "end": "13:00",
+    "name": "Kickboxing",
+    "active": true,
+    "trainer": "",
+    "room": ""
+   }
+  ]
+ },
+ "trainers": {
+  "items": [
+   {
+    "id": "ricardo",
+    "name": "Ricardo Almeida",
+    "fullName": "Ricardo Almeida",
+    "role": "Fundador & Personal Trainer",
+    "badge": "Fundador",
+    "photo": "/assets/coach/ricardo.jpeg",
+    "focusY": 35,
+    "areas": [
+     "pt",
+     "aulas"
+    ],
+    "tags": [
+     "Treino Personalizado",
+     "Emagrecimento & Performance",
+     "Reabilitação",
+     "Online"
+    ],
+    "bio": "Fundador do Vila Plus. Licenciado em Ciências do Desporto (Exercício Físico e Atividades de Academia) e mestre em Ensino de Educação Física. Especialista em emagrecimento, performance e reabilitação, com acompanhamento online.",
+    "specialties": [
+     "Treino Personalizado (emagrecimento, performance, reabilitação de lesões)",
+     "Acompanhamento Online"
+    ],
+    "education": [
+     "Licenciatura em Ciências do Desporto — Exercício Físico e Atividades de Academia",
+     "Mestrado em Ensino de Educação Física",
+     "Pilates Clínico MW1 (APPI)",
+     "Prescrição de Exercício na Gravidez e Pós-Parto",
+     "Exercício na Perda de Peso",
+     "Prevenção de Lesões no Futebol"
+    ],
+    "visible": true
+   },
+   {
+    "id": "tiago",
+    "name": "Tiago Magalhães",
+    "fullName": "Tiago Tavares Magalhães",
+    "role": "Personal Trainer",
+    "badge": "PT",
+    "photo": "/assets/coach/tiago.jpg",
+    "focusY": 35,
+    "areas": [
+     "pt",
+     "aulas"
+    ],
+    "tags": [
+     "Treino Personalizado",
+     "Aulas de Grupo",
+     "Treino Livre"
+    ],
+    "bio": "Personal trainer com foco em treino personalizado, aulas de grupo e acompanhamento do treino livre.",
+    "specialties": [
+     "Treino Personalizado",
+     "Aulas de Grupo",
+     "Treino Livre"
+    ],
+    "education": [
+     "Licenciatura em Desporto",
+     "Curso Profissional Técnico de Desporto",
+     "Treinador UEFA C",
+     "Técnico de Suporte Básico de Vida"
+    ],
+    "visible": true
+   },
+   {
+    "id": "rita",
+    "name": "Rita Cerqueira",
+    "fullName": "Rita Cerqueira",
+    "role": "Personal Trainer",
+    "badge": "PT",
+    "photo": "/assets/coach/rita.jpg",
+    "focusY": 30,
+    "areas": [
+     "pt",
+     "aulas"
+    ],
+    "tags": [
+     "Força / Musculação",
+     "Funcional / HIIT",
+     "Avaliações Físicas"
+    ],
+    "bio": "Personal trainer com foco em planeamento por objetivo, monitorização de resultados e aulas de grupo.",
+    "specialties": [
+     "Treino Personalizado (planos por objetivo)",
+     "Força / Musculação",
+     "Funcional / HIIT / Step / Aeróbica / Circuito / GAP",
+     "Avaliações Físicas"
+    ],
+    "education": [
+     "Licenciatura em Ciências do Desporto — UTAD",
+     "Mestrado em Ensino da Educação Física — UTAD (a decorrer)"
+    ],
+    "visible": true
+   },
+   {
+    "id": "ana",
+    "name": "Ana Pinto",
+    "fullName": "Ana Pinto",
+    "role": "Personal Trainer & Instrutora de Aulas de Grupo",
+    "badge": "PT",
+    "photo": "/assets/coach/ana.jpg",
+    "focusY": 35,
+    "areas": [
+     "pt",
+     "aulas"
+    ],
+    "tags": [
+     "Pilates",
+     "Step",
+     "Localizada",
+     "Zumba"
+    ],
+    "bio": "Personal trainer e instrutora de aulas de grupo com foco em Pilates, condicionamento e ritmos.",
+    "specialties": [
+     "Pilates (Matwork e Equipamentos)",
+     "Step",
+     "Localizada",
+     "Zumba Básico 1",
+     "Zumba Toning"
+    ],
+    "education": [
+     "Formação em Ensino da Educação Física nos ensinos básico e secundário"
+    ],
+    "visible": true
+   },
+   {
+    "id": "diogo",
+    "name": "Diogo Vieira",
+    "fullName": "Diogo Filipe Magalhães Vieira",
+    "role": "Personal Trainer & Instrutor de Aulas de Grupo",
+    "badge": "PT",
+    "photo": "/assets/coach/diogo.jpg",
+    "focusY": 30,
+    "areas": [
+     "pt",
+     "aulas"
+    ],
+    "tags": [
+     "Treino Personalizado",
+     "Circuito / Funcional",
+     "Treino de Força"
+    ],
+    "bio": "Personal trainer com experiência em treino personalizado, aulas de grupo funcionais e treino de força. Foco em performance e condicionamento físico.",
+    "specialties": [
+     "Treino Personalizado",
+     "Aulas de Grupo (Circuito / Funcional)",
+     "Treino de Força"
+    ],
+    "education": [
+     "Licenciatura em Treino Desportivo",
+     "Alto Rendimento — Preparador Físico Nível 1"
+    ],
+    "visible": true
+   },
+   {
+    "id": "miguela",
+    "name": "Miguela Queirós",
+    "fullName": "Miguela Queirós",
+    "role": "Fisioterapeuta",
+    "badge": "Fisioterapeuta",
+    "photo": "/assets/coach/miguela.jpg",
+    "focusY": 35,
+    "areas": [
+     "fisio"
+    ],
+    "tags": [
+     "Quiropraxia",
+     "Acupuntura",
+     "Pilates Clínico"
+    ],
+    "bio": "Fisioterapeuta com formação em quiropraxia, acupuntura/eletropuntura, ecografia e Pilates Clínico. Foco em reabilitação funcional e dor músculo-esquelética.",
+    "specialties": [
+     "Quiropraxia",
+     "Acupuntura",
+     "Pilates Clínico",
+     "Reabilitação Perineal",
+     "Kinesiotaping",
+     "Ecografia"
+    ],
+    "education": [
+     "Licenciatura em Fisioterapia",
+     "Quiropraxia da Coluna Vertebral",
+     "Acupuntura e Eletropuntura",
+     "Ecografia",
+     "Pilates Clínico Matwork 1",
+     "Reabilitação Perineal Ativa",
+     "Kinesiotaping"
+    ],
+    "visible": true
+   },
+   {
+    "id": "daniela",
+    "name": "Daniela Custódio",
+    "fullName": "Daniela Custódio",
+    "role": "Nutricionista Desportiva",
+    "badge": "Nutricionista",
+    "photo": "/assets/coach/daniela.jpeg",
+    "focusY": 40,
+    "areas": [
+     "nutricao"
+    ],
+    "tags": [
+     "Nutrição Desportiva",
+     "Planos Alimentares",
+     "Emagrecimento"
+    ],
+    "bio": "Nutricionista (cédula 0935N) com certificação em Nutrição Desportiva e 14 anos de experiência em nutrição clínica, com foco em emagrecimento sustentável.",
+    "specialties": [
+     "Nutrição Desportiva",
+     "Emagrecimento",
+     "Nutrição Clínica",
+     "Planos Alimentares",
+     "Reeducação Alimentar",
+     "Suplementação"
+    ],
+    "education": [
+     "Certificação em Nutrição Desportiva",
+     "14 anos de experiência em Nutrição Clínica (ênfase em emagrecimento)"
+    ],
+    "visible": true
+   },
+   {
+    "id": "rita-teixeira",
+    "name": "Rita Teixeira",
+    "fullName": "Rita Teixeira",
+    "role": "Fisioterapeuta & Instrutora de Pilates",
+    "badge": "Pilates",
+    "photo": "/assets/coach/rita_teixeira.jpg",
+    "focusY": 30,
+    "areas": [
+     "fisio",
+     "aulas"
+    ],
+    "tags": [
+     "Pilates Clínico",
+     "Aulas de Grupo",
+     "Fisioterapia",
+     "Massagens"
+    ],
+    "bio": "Fisioterapeuta e instrutora de Pilates. Foco em Pilates Clínico (individual, duo e aulas de grupo), tratamentos de fisioterapia e massagens.",
+    "specialties": [
+     "Pilates Clínico Individual e Duo",
+     "Aulas de Grupo de Pilates Clínico",
+     "Tratamentos de Fisioterapia",
+     "Massagens"
+    ],
+    "education": [
+     "Licenciatura em Fisioterapia",
+     "Pós-graduação em Fisioterapia Cardiorrespiratória",
+     "Curso Avançado em Reabilitação Desportiva",
+     "Curso de Fisioterapia Desportiva — Especialização em Futebol",
+     "Formação em Pilates Clínico MW1, MW2 e MW3",
+     "Formação de Pilates para Escoliose",
+     "Formação em Pilates de Equipamentos"
+    ],
+    "visible": true
+   }
+  ]
+ },
+ "trainersPage": {
+  "filters": [
+   {
+    "id": "pt",
+    "label": "Personal Trainers"
+   },
+   {
+    "id": "aulas",
+    "label": "Aulas de Grupo"
+   },
+   {
+    "id": "fisio",
+    "label": "Fisioterapia"
+   },
+   {
+    "id": "nutricao",
+    "label": "Nutrição"
+   }
+  ],
+  "careersEnabled": true,
+  "careersTitle": "Juntar-me à equipa",
+  "careersLead": "Gostavas de fazer parte do Vila Plus? Conta-nos quem és e em que área queres colaborar.",
+  "requirementsTitle": "O que procuramos",
+  "requirements": [
+   "Formação em Educação Física ou áreas relacionadas",
+   "Conhecimento em treino personalizado e musculação",
+   "Boa comunicação e empatia com os clientes",
+   "Disponibilidade para horários flexíveis",
+   "Espírito de equipa e atitude proativa"
+  ]
+ },
+ "projects": {
+  "items": [
+   {
+    "id": "off-season",
+    "title": "Off Season",
+    "chip": "Preparação física",
+    "cover": "/assets/projetos/off-season/1.jpg",
+    "summary": "Uma oportunidade para melhorar a condição física, corrigir desequilíbrios musculares ou manter-te ativo entre épocas desportivas.",
+    "features": [
+     "Avaliação física personalizada",
+     "Treinos no campo e no ginásio",
+     "Sessões em grupo e individuais",
+     "Suporte contínuo e acompanhamento"
+    ],
+    "about": "Ideal para melhorar a condição física, corrigir desequilíbrios e manter a atividade entre épocas.",
+    "facts": [
+     {
+      "label": "Inclui",
+      "text": "Avaliação física, ginásio + campo, sessões individuais/grupo e suporte."
+     },
+     {
+      "label": "Objetivos",
+      "text": "Evolução física, prevenção de lesões e consistência."
+     }
+    ],
+    "cta": {
+     "label": "Quero saber mais",
+     "to": "#proposta"
+    },
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/projetos/off-season/1.jpg",
+      "alt": "Off Season — treino de campo"
+     },
+     {
+      "type": "image",
+      "src": "/assets/projetos/off-season/2.jpg",
+      "alt": "Off Season — atletas"
+     },
+     {
+      "type": "image",
+      "src": "/assets/projetos/off-season/3.jpg",
+      "alt": "Off Season — ginásio"
+     },
+     {
+      "type": "video",
+      "src": "/assets/projetos/off-season/off.mp4",
+      "alt": "Vídeo do programa Off Season"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "programa-55",
+    "title": "Programa 55+",
+    "chip": "Comunidade sénior",
+    "cover": "/assets/projetos/programa-55/55.jpg",
+    "summary": "Colaboração com a Junta de Freguesia de Vila Caiz. Mais do que treinar: energia, mobilidade e laços na comunidade.",
+    "features": [
+     "Aulas seguras e acompanhadas",
+     "Exercício adaptado + convívio",
+     "Mobilidade e equilíbrio",
+     "Gratuito para +55"
+    ],
+    "about": "Iniciativa gratuita para a comunidade sénior, com acompanhamento seguro e adaptado.",
+    "facts": [
+     {
+      "label": "Benefícios",
+      "text": "Mobilidade, equilíbrio, hábitos saudáveis e convívio."
+     },
+     {
+      "label": "Para quem",
+      "text": "Maiores de 55 anos."
+     }
+    ],
+    "media": [
+     {
+      "type": "video",
+      "src": "/assets/projetos/programa-55/1.mp4",
+      "alt": "Programa 55+ — vídeo 1"
+     },
+     {
+      "type": "video",
+      "src": "/assets/projetos/programa-55/2.mp4",
+      "alt": "Programa 55+ — vídeo 2"
+     },
+     {
+      "type": "video",
+      "src": "/assets/projetos/programa-55/WhatsApp Video 2025-09-12 at 17.29.01.mp4",
+      "alt": "Programa 55+ — vídeo 3"
+     }
+    ],
+    "cta": {
+     "label": "Quero saber mais",
+     "to": "#proposta"
+    },
+    "visible": true
+   },
+   {
+    "id": "poe-te-a-bulir",
+    "title": "Põe-te a Bulir",
+    "chip": "Ar livre",
+    "cover": "/assets/projetos/poe-te-a-bulir/1.jpg",
+    "summary": "Aulas gratuitas ao ar livre entre junho e setembro, na Av. General Silveira. Energia, ritmo e boa disposição.",
+    "features": [
+     "Aulas gratuitas",
+     "Zumba e Aeróbica",
+     "Para todas as idades",
+     "Saúde e inclusão"
+    ],
+    "about": "Aulas gratuitas ao ar livre aos fins de semana, entre junho e setembro.",
+    "facts": [
+     {
+      "label": "Modalidades",
+      "text": "Zumba, Aeróbica e aulas de ritmo."
+     },
+     {
+      "label": "Inclusão",
+      "text": "Aberto a todas as idades e níveis."
+     }
+    ],
+    "cta": {
+     "label": "Quero participar",
+     "to": "/contactos"
+    },
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/projetos/poe-te-a-bulir/1.jpg",
+      "alt": "Põe-te a Bulir — aula ao ar livre"
+     },
+     {
+      "type": "image",
+      "src": "/assets/projetos/poe-te-a-bulir/2.jpg",
+      "alt": "Põe-te a Bulir — participantes"
+     },
+     {
+      "type": "image",
+      "src": "/assets/projetos/poe-te-a-bulir/3.jpg",
+      "alt": "Põe-te a Bulir — Zumba"
+     },
+     {
+      "type": "image",
+      "src": "/assets/projetos/poe-te-a-bulir/4.jpg",
+      "alt": "Põe-te a Bulir — Aeróbica"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "id": "team-building",
+    "title": "Team Building",
+    "chip": "Empresas & equipas",
+    "cover": "/assets/projetos/team-building/1.jpg",
+    "summary": "Experiências físicas e motivadoras que fortalecem a união, a comunicação e a energia coletiva.",
+    "features": [
+     "Confiança e coesão",
+     "Indoor/Outdoor",
+     "Desafios colaborativos",
+     "Intensidade flexível"
+    ],
+    "about": "Refresca a energia das equipas com desafios colaborativos e dinâmicas físicas.",
+    "facts": [
+     {
+      "label": "Objetivos",
+      "text": "Melhor ambiente, coesão e motivação."
+     },
+     {
+      "label": "Formato",
+      "text": "Indoor/Outdoor, com facilitadores certificados."
+     }
+    ],
+    "cta": {
+     "label": "Pedir proposta",
+     "to": "#proposta"
+    },
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/projetos/team-building/1.jpg",
+      "alt": "Team Building — equipa"
+     },
+     {
+      "type": "image",
+      "src": "/assets/projetos/team-building/2.jpg",
+      "alt": "Team Building — desafio"
+     }
+    ],
+    "visible": true
+   }
+  ],
+  "formTitle": "Propor projeto ou parceria",
+  "formLead": "Preenche o formulário e entramos em contacto brevemente."
+ },
+ "albums": {
+  "items": [
+   {
+    "dateLabel": "",
+    "cover": "/assets/noticias/blackf.png",
+    "id": "blackfriday-2025",
+    "title": "Black Friday no Vila Plus",
+    "date": "2025-11-28",
+    "location": "Vila Plus",
+    "category": "Eventos",
+    "tags": [
+     "Black Friday",
+     "Campanhas",
+     "Promoções"
+    ],
+    "description": "A nossa campanha de Black Friday em vídeo.",
+    "media": [
+     {
+      "type": "video",
+      "src": "/assets/noticias/blackfvideo.mp4"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "dateLabel": "",
+    "cover": "",
+    "id": "jantar-natal-2025",
+    "title": "Jantar de Natal",
+    "date": "2025-11-22",
+    "location": "Vila Plus",
+    "category": "Eventos",
+    "tags": [
+     "Jantar de Natal",
+     "Comunidade",
+     "Convívio"
+    ],
+    "description": "Jantar de Natal do Vila Plus — convívio, partilha e muita boa disposição.",
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_8014.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_8050.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_8058.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_8064.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_8119.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_8181.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_8184.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_8189.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7838.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7846.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7851.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7855.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7858.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7871.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7910.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7921.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7974.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7983.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7989.JPG"
+     },
+     {
+      "type": "image",
+      "src": "/assets/jantar_natal/IMG_7835.JPG"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "dateLabel": "",
+    "cover": "",
+    "id": "caminhada-10k-pico960",
+    "title": "Caminhada 10 km — Pico 960",
+    "date": "2025-05-10",
+    "location": "Percurso Pico 960",
+    "category": "Outdoor",
+    "tags": [
+     "Caminhada",
+     "Ar livre",
+     "Comunidade"
+    ],
+    "description": "Trilho de 10 km com vista incrível — foco em convívio, saúde e contacto com a natureza.",
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/pico/4af96520-344f-46c7-97db-831e8ad4b906.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/pico/4df96272-b002-4973-bb9b-5a6209f8fd60.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/pico/ae28a9fd-e134-44c1-be55-5e9079b87641.jpg"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "dateLabel": "",
+    "cover": "",
+    "id": "carnaval-2025",
+    "title": "Carnaval 2025",
+    "date": "2025-03-04",
+    "location": "Vila Plus",
+    "category": "Eventos",
+    "tags": [
+     "Carnaval",
+     "Comunidade",
+     "Diversão"
+    ],
+    "description": "Aulas temáticas, disfarces e muita energia! Obrigado a todos pela participação.",
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/carnaval/aff6b15a-d91e-4836-96f3-8733c012b190.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/carnaval/d27a52f8-2bea-41c9-bef8-4f6056e7a4bf.jpg"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "dateLabel": "",
+    "cover": "",
+    "id": "workshop-nutricao-2025",
+    "title": "Workshop de Nutrição",
+    "date": "2025-01-25",
+    "location": "Vila Plus",
+    "category": "Eventos",
+    "tags": [
+     "Nutrição",
+     "Workshop",
+     "Saúde"
+    ],
+    "description": "Sessão prática e dinâmica sobre hábitos alimentares e estratégias para performance e recuperação.",
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/nutricao/3f0a2043-2afa-417e-bdbb-d85f078843cd.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/nutricao/4cd48e8d-d381-432f-b558-97d48b301724.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/nutricao/6929aa3c-8065-4960-8eaa-b61a6ae2a2ac.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/nutricao/bb735a02-9d2a-465e-86da-73f5103da4a4.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/nutricao/bcda35a4-57a3-405a-a35b-ecd529fe1c69.jpg"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "dateLabel": "Sempre a acontecer",
+    "cover": "",
+    "id": "treino-personalizado",
+    "title": "Treino Personalizado",
+    "date": "2025-01-01",
+    "location": "Vila Plus",
+    "category": "Aulas",
+    "tags": [
+     "Vídeos",
+     "Treino Personalizado"
+    ],
+    "description": "Clipes de sessões de Treino Personalizado no Vila Plus.",
+    "media": [
+     {
+      "type": "video",
+      "src": "/assets/1.mp4"
+     },
+     {
+      "type": "video",
+      "src": "/assets/2.mp4"
+     },
+     {
+      "type": "video",
+      "src": "/assets/3.mp4"
+     },
+     {
+      "type": "video",
+      "src": "/assets/4.mp4"
+     },
+     {
+      "type": "video",
+      "src": "/assets/5.mp4"
+     },
+     {
+      "type": "video",
+      "src": "/assets/6.mp4"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "dateLabel": "Sempre a acontecer",
+    "cover": "",
+    "id": "aulas-grupo",
+    "title": "Pilates, Zumba & Avaliação Física",
+    "date": "2024-04-01",
+    "location": "Vila Plus",
+    "category": "Aulas",
+    "tags": [
+     "Pilates",
+     "Zumba",
+     "HIIT",
+     "Avaliação Física"
+    ],
+    "description": "Energia e variedade — do HIIT ao Pilates, passando pela dança e pelas avaliações físicas.",
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/zumpi/c89ca5bd-c410-4176-94c7-b30b6986bd7f.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/237ea699-109a-4ed8-a45b-4e39173de3b6.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/2dca591e-c68a-45f0-ba8d-2071e0fb4509.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/2f13da4e-f434-406d-a398-17af186a753b.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/49712be2-0060-4ebb-b513-974be4631c1f.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/7a9696fc-7517-4cac-988e-d9dc46e0146e.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/a06b9b7b-c46e-4ec1-977b-fee7fe565344.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/a7a1e0c4-43d2-4789-9f41-a4ae6459f5e7.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/b48ce292-f13d-4a5e-94cc-da966df0a50c.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/c847bc0b-4af4-468d-a642-6a195f64105f.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/c88d69c7-674d-4efb-aacc-372fdf46a705.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/dc93feff-407d-4f5d-b2fc-88672638fe98.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/de420076-c555-4eda-85db-f7947fe5cdbb.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/f5fd6eab-2b74-4d02-a469-f098d3bf29a2.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/zumpi/f8d74aa8-49a7-4adc-857e-b370d68c7dde.jpg"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "dateLabel": "",
+    "cover": "",
+    "id": "inauguracao",
+    "title": "Inauguração",
+    "date": "2023-10-01",
+    "location": "Vila Plus",
+    "category": "Eventos",
+    "tags": [
+     "Início",
+     "Comunidade"
+    ],
+    "description": "O começo desta caminhada — obrigado a todos os presentes!",
+    "media": [
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/0bfdc6bc-d98f-4491-b738-615dd6fb7dd2.jpg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.17 (1).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.17 (2).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.17.jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (1).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (2).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (3).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (4).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (5).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (6).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (7).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (8).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (9).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (10).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (11).jpeg"
+     },
+     {
+      "type": "image",
+      "src": "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18.jpeg"
+     }
+    ],
+    "visible": true
+   }
+  ],
+  "categories": [
+   "Eventos",
+   "Outdoor",
+   "Aulas"
+  ]
+ },
+ "partners": {
+  "items": [
+   {
+    "name": "Inside Box",
+    "logo": "/assets/partners/ib.avif",
+    "area": "Equipamento & acessórios",
+    "links": [
+     {
+      "label": "Visitar loja",
+      "href": "https://insidebox.pt/"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "name": "Prozis",
+    "logo": "/assets/partners/pr.png",
+    "area": "Nutrição & suplementação",
+    "links": [
+     {
+      "label": "Ir ao site",
+      "href": "https://www.prozis.com"
+     },
+     {
+      "label": "Pedir desconto",
+      "href": "#prozis"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "name": "GCD Vila Caiz",
+    "logo": "/assets/partners/vila.png",
+    "area": "Parceiro desportivo",
+    "links": [
+     {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/gcdvilacaiz/"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "name": "Augusta Peixoto Esteticista",
+    "logo": "/assets/partners/Augusta_Peixoto.jpeg",
+    "area": "Estética & bem-estar",
+    "links": [
+     {
+      "label": "967 244 834",
+      "href": "tel:+351967244834"
+     },
+     {
+      "label": "Localização",
+      "href": "https://www.google.com/maps/search/?api=1&query=Rua%20Padre%20%C3%81lvaro%20da%20Silva%20Barbosa%2C%204600-782%20Vila%20Caiz"
+     }
+    ],
+    "visible": true
+   },
+   {
+    "name": "Ana’s Eventos",
+    "logo": "/assets/partners/anas.jpg",
+    "area": "Organização de eventos",
+    "links": [
+     {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/anas_evento/"
+     }
+    ],
+    "visible": true
+   }
+  ],
+  "listTitle": "Parceiros Vila Plus",
+  "listLead": "Conhece os nossos parceiros. Torna-te sócio Vila Plus e aproveita os descontos.",
+  "promoEnabled": true,
+  "promoLogo": "/assets/partners/pr.png",
+  "promoTitle": "Prozis com o desconto Vila Plus",
+  "promoText": "Queres adquirir produtos Prozis com o nosso desconto exclusivo? Preenche o questionário e damos-te todas as informações — tratamos da encomenda por ti.",
+  "promoLinkLabel": "Ver produtos no site da Prozis",
+  "promoLink": "https://www.prozis.com",
+  "stepsTitle": "Como nos tornamos parceiros",
+  "stepsLead": "Simples, transparente e rápido — damos-te o palco e cuidamos da ativação.",
+  "steps": [
+   {
+    "title": "Fala connosco",
+    "text": "Diz-nos o teu objetivo e o teu público. Respondemos em 24h."
+   },
+   {
+    "title": "Proposta",
+    "text": "Desenhamos benefícios e comunicação para ambos os lados."
+   },
+   {
+    "title": "Ativação",
+    "text": "Campanhas, eventos e destaque no ginásio e nas redes sociais."
+   }
+  ],
+  "formTitle": "Junta a tua marca ao Vila Plus",
+  "formLead": "Envia-nos uma mensagem — respondemos sem compromisso."
+ },
+ "faq": {
+  "title": "Perguntas frequentes",
+  "lead": "As respostas rápidas às dúvidas mais comuns.",
+  "items": [
+   {
+    "q": "Existe algum período de fidelização?",
+    "a": "Não! No Vila Plus acreditamos na liberdade de escolha. Os nossos planos são flexíveis e sem fidelização — treinas connosco enquanto fizer sentido para ti."
+   },
+   {
+    "q": "Posso experimentar o ginásio antes de me inscrever? É preciso marcação?",
+    "a": "Claro! Oferecemos uma aula experimental gratuita para conheceres o espaço, os serviços e a equipa. Só precisas de marcação prévia para as aulas de grupo, incluindo as experimentais."
+   },
+   {
+    "q": "Quais são os horários do ginásio e das aulas de grupo?",
+    "a": "De segunda a sexta, das 7h às 13h e das 16h às 22h. Ao sábado, das 9h às 17h. Os horários das aulas estão na página de Serviços e nas nossas redes sociais."
+   },
+   {
+    "q": "Que planos e modalidades de pagamento existem?",
+    "a": "Temos mensalidades, pacotes de aulas e treinos personalizados, com descontos para estudantes, +60, casais e sócios do GCD Vila Caiz. Fala connosco para escolheres a melhor opção para ti."
+   },
+   {
+    "q": "Que aulas de grupo existem e para quem são indicadas?",
+    "a": "Kickboxing, Pilates Clínico, Zumba, Step, Circuito, Funcional, HIIT, Aeróbica e GAP. Todas são adaptadas a diferentes níveis, de iniciantes a avançados."
+   },
+   {
+    "q": "Como funciona o treino personalizado?",
+    "a": "É feito à medida dos teus objetivos, com acompanhamento individual de um personal trainer que orienta os exercícios e te ajuda a atingir resultados de forma segura."
+   },
+   {
+    "q": "Posso ter acompanhamento com a nutricionista?",
+    "a": "Sim! A nossa nutricionista faz consultas individuais e cria planos alimentares personalizados, alinhados com os teus objetivos de treino e bem-estar."
+   },
+   {
+    "q": "Que serviços de fisioterapia e tratamentos estão disponíveis?",
+    "a": "Fisioterapia, pressoterapia, drenagem linfática, cavitação, radiofrequência, HIFU e massagens relaxantes ou modeladoras. Cada tratamento é ajustado às tuas necessidades."
+   },
+   {
+    "q": "Posso cancelar ou reagendar aulas?",
+    "a": "Sim. Podes cancelar ou reagendar com aviso prévio — basta entrares em contacto connosco."
+   },
+   {
+    "q": "Há estacionamento?",
+    "a": "Sim, há estacionamento gratuito nas imediações e o acesso por transporte público é fácil."
+   }
+  ]
+ },
+ "contactPage": {
+  "phoneNote": "Marcações e informações no horário de funcionamento.",
+  "whatsappNote": "A forma mais rápida de falar connosco.",
+  "emailNote": "Respondemos no próprio dia ou no dia útil seguinte.",
+  "locationTitle": "Onde estamos",
+  "locationLead": "Visita-nos para uma aula experimental e conhece o espaço.",
+  "locationImage": "/assets/zumpi/7a9696fc-7517-4cac-988e-d9dc46e0146e.jpg",
+  "classesNote": "As experimentais gratuitas requerem marcação. Fala connosco para te reservarmos lugar.",
+  "formTitle": "Envia-nos uma mensagem",
+  "formLead": "Respondemos normalmente no próprio dia ou no dia útil seguinte."
+ },
+ "forms": {
+  "general": "https://formspree.io/f/xqadoryk",
+  "careers": "https://formspree.io/f/myzpvyae",
+  "subjects": [
+   "Aula experimental",
+   "Campanha de adesão",
+   "Planos e mensalidades",
+   "Treino personalizado",
+   "Fisioterapia",
+   "Nutrição",
+   "Informações gerais",
+   "Outro"
+  ],
+  "privacy": "Respeitamos a tua privacidade: só usamos estes dados para responder ao teu pedido.",
+  "success": "Obrigado! Recebemos a tua mensagem e vamos responder em breve."
+ },
+ "products": {
+  "items": [],
+  "categories": [
+   {
+    "id": "vestuario",
+    "label": "Vestuário"
+   },
+   {
+    "id": "acessorios",
+    "label": "Acessórios"
+   },
+   {
+    "id": "suplementos",
+    "label": "Suplementos"
+   },
+   {
+    "id": "nutricao",
+    "label": "Nutrição"
+   }
+  ],
+  "title": "Os nossos produtos",
+  "orderTitle": "Não encontraste o que procuras?",
+  "orderLead": "Preenche o formulário e trataremos da tua encomenda diretamente contigo.",
+  "cartNote": "A encomenda é finalizada por WhatsApp — confirmamos disponibilidade, promoções ativas e levantamento."
+ },
+ "news": {
+  "items": []
+ },
+ "cta": {
+  "title1": "Calça as sapatilhas.",
+  "title2": "Nós tratamos do resto.",
+  "text": "A primeira aula é por nossa conta.",
+  "button": "Marcar aula grátis"
+ },
+ "theme": {
+  "navy": "#1f5073",
+  "wall": "#0a74b0",
+  "gold": "#d4af37",
+  "ink": "#0a1824"
+ }
+}

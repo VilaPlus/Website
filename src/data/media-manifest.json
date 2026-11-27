@@ -1,0 +1,627 @@
+{
+ "/assets/1.mp4": {
+  "poster": "/assets/_posters/1.jpg"
+ },
+ "/assets/2.mp4": {
+  "poster": "/assets/_posters/2.jpg"
+ },
+ "/assets/3.mp4": {
+  "poster": "/assets/_posters/3.jpg"
+ },
+ "/assets/4.mp4": {
+  "poster": "/assets/_posters/4.jpg"
+ },
+ "/assets/5.mp4": {
+  "poster": "/assets/_posters/5.jpg"
+ },
+ "/assets/6.mp4": {
+  "poster": "/assets/_posters/6.jpg"
+ },
+ "/assets/brand/logo-white.png": {
+  "w": 640,
+  "h": 308
+ },
+ "/assets/brand/logo.png": {
+  "w": 640,
+  "h": 308
+ },
+ "/assets/carnaval/aff6b15a-d91e-4836-96f3-8733c012b190.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/carnaval/aff6b15a-d91e-4836-96f3-8733c012b190.webp"
+ },
+ "/assets/carnaval/d27a52f8-2bea-41c9-bef8-4f6056e7a4bf.jpg": {
+  "w": 1920,
+  "h": 1440,
+  "thumb": "/assets/_thumbs/carnaval/d27a52f8-2bea-41c9-bef8-4f6056e7a4bf.webp"
+ },
+ "/assets/coach/ana.jpg": {
+  "w": 1062,
+  "h": 1076,
+  "thumb": "/assets/_thumbs/coach/ana.webp"
+ },
+ "/assets/coach/daniela.jpeg": {
+  "w": 1055,
+  "h": 1183,
+  "thumb": "/assets/_thumbs/coach/daniela.webp"
+ },
+ "/assets/coach/diogo.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/coach/diogo.webp"
+ },
+ "/assets/coach/miguela.jpg": {
+  "w": 1535,
+  "h": 1795,
+  "thumb": "/assets/_thumbs/coach/miguela.webp"
+ },
+ "/assets/coach/ricardo.jpeg": {
+  "w": 1028,
+  "h": 1119,
+  "thumb": "/assets/_thumbs/coach/ricardo.webp"
+ },
+ "/assets/coach/rita_teixeira.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/coach/rita_teixeira.webp"
+ },
+ "/assets/coach/rita.jpg": {
+  "w": 1135,
+  "h": 1061,
+  "thumb": "/assets/_thumbs/coach/rita.webp"
+ },
+ "/assets/coach/tank_top_preto.jpeg": {
+  "w": 900,
+  "h": 788
+ },
+ "/assets/coach/tiago.jpg": {
+  "w": 1064,
+  "h": 1127,
+  "thumb": "/assets/_thumbs/coach/tiago.webp"
+ },
+ "/assets/gym-old.jpg": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/gym-old.webp"
+ },
+ "/assets/inauguracao/0bfdc6bc-d98f-4491-b738-615dd6fb7dd2.jpg": {
+  "w": 900,
+  "h": 1600,
+  "thumb": "/assets/_thumbs/inauguracao/0bfdc6bc-d98f-4491-b738-615dd6fb7dd2.webp"
+ },
+ "/assets/inauguracao/europeia.jpg": {
+  "w": 1600,
+  "h": 1131,
+  "thumb": "/assets/_thumbs/inauguracao/europeia.webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.17 (1).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.17 (1).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.17 (2).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.17 (2).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.17.jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.17.webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (1).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (1).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (10).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (10).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (11).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (11).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (2).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (2).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (3).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (3).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (4).jpeg": {
+  "w": 1920,
+  "h": 1081,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (4).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (5).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (5).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (6).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (6).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (7).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (7).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (8).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (8).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (9).jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18 (9).webp"
+ },
+ "/assets/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18.jpeg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/inauguracao/WhatsApp Image 2025-09-12 at 12.23.18.webp"
+ },
+ "/assets/jantar_natal/IMG_7835.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7835.webp"
+ },
+ "/assets/jantar_natal/IMG_7838.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7838.webp"
+ },
+ "/assets/jantar_natal/IMG_7846.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7846.webp"
+ },
+ "/assets/jantar_natal/IMG_7851.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7851.webp"
+ },
+ "/assets/jantar_natal/IMG_7855.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7855.webp"
+ },
+ "/assets/jantar_natal/IMG_7858.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7858.webp"
+ },
+ "/assets/jantar_natal/IMG_7871.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7871.webp"
+ },
+ "/assets/jantar_natal/IMG_7910.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7910.webp"
+ },
+ "/assets/jantar_natal/IMG_7921.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7921.webp"
+ },
+ "/assets/jantar_natal/IMG_7974.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7974.webp"
+ },
+ "/assets/jantar_natal/IMG_7983.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7983.webp"
+ },
+ "/assets/jantar_natal/IMG_7989.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_7989.webp"
+ },
+ "/assets/jantar_natal/IMG_8014.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_8014.webp"
+ },
+ "/assets/jantar_natal/IMG_8050.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_8050.webp"
+ },
+ "/assets/jantar_natal/IMG_8058.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_8058.webp"
+ },
+ "/assets/jantar_natal/IMG_8064.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_8064.webp"
+ },
+ "/assets/jantar_natal/IMG_8119.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_8119.webp"
+ },
+ "/assets/jantar_natal/IMG_8181.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_8181.webp"
+ },
+ "/assets/jantar_natal/IMG_8184.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_8184.webp"
+ },
+ "/assets/jantar_natal/IMG_8189.JPG": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/jantar_natal/IMG_8189.webp"
+ },
+ "/assets/logoazulcinza.png": {
+  "w": 1711,
+  "h": 1060,
+  "thumb": "/assets/_thumbs/logoazulcinza.webp"
+ },
+ "/assets/noticias/blackf.png": {
+  "w": 1024,
+  "h": 1024,
+  "thumb": "/assets/_thumbs/noticias/blackf.webp"
+ },
+ "/assets/noticias/blackfvideo.mp4": {
+  "poster": "/assets/_posters/noticias/blackfvideo.jpg"
+ },
+ "/assets/noticias/sorteio_natal.png": {
+  "w": 1024,
+  "h": 1024,
+  "thumb": "/assets/_thumbs/noticias/sorteio_natal.webp"
+ },
+ "/assets/nutricao/3f0a2043-2afa-417e-bdbb-d85f078843cd.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/nutricao/3f0a2043-2afa-417e-bdbb-d85f078843cd.webp"
+ },
+ "/assets/nutricao/4cd48e8d-d381-432f-b558-97d48b301724.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/nutricao/4cd48e8d-d381-432f-b558-97d48b301724.webp"
+ },
+ "/assets/nutricao/6929aa3c-8065-4960-8eaa-b61a6ae2a2ac.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/nutricao/6929aa3c-8065-4960-8eaa-b61a6ae2a2ac.webp"
+ },
+ "/assets/nutricao/bb735a02-9d2a-465e-86da-73f5103da4a4.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/nutricao/bb735a02-9d2a-465e-86da-73f5103da4a4.webp"
+ },
+ "/assets/nutricao/bcda35a4-57a3-405a-a35b-ecd529fe1c69.jpg": {
+  "w": 1920,
+  "h": 1440,
+  "thumb": "/assets/_thumbs/nutricao/bcda35a4-57a3-405a-a35b-ecd529fe1c69.webp"
+ },
+ "/assets/partners/anas.jpg": {
+  "w": 150,
+  "h": 150
+ },
+ "/assets/partners/Augusta_Peixoto.jpeg": {
+  "w": 574,
+  "h": 574
+ },
+ "/assets/partners/ib.avif": {
+  "w": 240,
+  "h": 96
+ },
+ "/assets/partners/pr.png": {
+  "w": 320,
+  "h": 320
+ },
+ "/assets/partners/vila.png": {
+  "w": 337,
+  "h": 392,
+  "thumb": "/assets/_thumbs/partners/vila.webp"
+ },
+ "/assets/pico/4af96520-344f-46c7-97db-831e8ad4b906.jpg": {
+  "w": 1533,
+  "h": 1151,
+  "thumb": "/assets/_thumbs/pico/4af96520-344f-46c7-97db-831e8ad4b906.webp"
+ },
+ "/assets/pico/4df96272-b002-4973-bb9b-5a6209f8fd60.jpg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/pico/4df96272-b002-4973-bb9b-5a6209f8fd60.webp"
+ },
+ "/assets/pico/ae28a9fd-e134-44c1-be55-5e9079b87641.jpg": {
+  "w": 1081,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/pico/ae28a9fd-e134-44c1-be55-5e9079b87641.webp"
+ },
+ "/assets/projetos/off-season/1.jpg": {
+  "w": 1133,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/projetos/off-season/1.webp"
+ },
+ "/assets/projetos/off-season/2.jpg": {
+  "w": 1280,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/projetos/off-season/2.webp"
+ },
+ "/assets/projetos/off-season/3.jpg": {
+  "w": 1066,
+  "h": 1600,
+  "thumb": "/assets/_thumbs/projetos/off-season/3.webp"
+ },
+ "/assets/projetos/off-season/off.mp4": {
+  "poster": "/assets/_posters/projetos/off-season/off.jpg"
+ },
+ "/assets/projetos/poe-te-a-bulir/1.jpg": {
+  "w": 1920,
+  "h": 1440,
+  "thumb": "/assets/_thumbs/projetos/poe-te-a-bulir/1.webp"
+ },
+ "/assets/projetos/poe-te-a-bulir/2.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/projetos/poe-te-a-bulir/2.webp"
+ },
+ "/assets/projetos/poe-te-a-bulir/3.jpg": {
+  "w": 1600,
+  "h": 1066,
+  "thumb": "/assets/_thumbs/projetos/poe-te-a-bulir/3.webp"
+ },
+ "/assets/projetos/poe-te-a-bulir/4.jpg": {
+  "w": 1600,
+  "h": 1066,
+  "thumb": "/assets/_thumbs/projetos/poe-te-a-bulir/4.webp"
+ },
+ "/assets/projetos/programa-55/1.mp4": {
+  "poster": "/assets/_posters/projetos/programa-55/1.jpg"
+ },
+ "/assets/projetos/programa-55/2.mp4": {
+  "poster": "/assets/_posters/projetos/programa-55/2.jpg"
+ },
+ "/assets/projetos/programa-55/55.jpg": {
+  "w": 1024,
+  "h": 600,
+  "thumb": "/assets/_thumbs/projetos/programa-55/55.webp"
+ },
+ "/assets/projetos/programa-55/capa.jpg": {
+  "w": 720,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/projetos/programa-55/capa.webp"
+ },
+ "/assets/projetos/programa-55/WhatsApp Video 2025-09-12 at 17.29.01.mp4": {
+  "poster": "/assets/_posters/projetos/programa-55/WhatsApp Video 2025-09-12 at 17.29.01.jpg"
+ },
+ "/assets/projetos/team-building/1.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/projetos/team-building/1.webp"
+ },
+ "/assets/projetos/team-building/2.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/projetos/team-building/2.webp"
+ },
+ "/assets/servicos/aero.mp4": {
+  "poster": "/assets/_posters/servicos/aero.jpg"
+ },
+ "/assets/servicos/fisio.mp4": {
+  "poster": "/assets/_posters/servicos/fisio.jpg"
+ },
+ "/assets/servicos/fisio2.mp4": {
+  "poster": "/assets/_posters/servicos/fisio2.jpg"
+ },
+ "/assets/servicos/gap.mp4": {
+  "poster": "/assets/_posters/servicos/gap.jpg"
+ },
+ "/assets/servicos/kick.mp4": {
+  "poster": "/assets/_posters/servicos/kick.jpg"
+ },
+ "/assets/servicos/nutri1.jpg": {
+  "w": 1152,
+  "h": 639,
+  "thumb": "/assets/_thumbs/servicos/nutri1.webp"
+ },
+ "/assets/servicos/nutri2.jpg": {
+  "w": 1080,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/servicos/nutri2.webp"
+ },
+ "/assets/servicos/pilates.mp4": {
+  "poster": "/assets/_posters/servicos/pilates.jpg"
+ },
+ "/assets/shop/beat_the_odds_2.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/beat_the_odds_2.webp"
+ },
+ "/assets/shop/beat_the_odds.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/beat_the_odds.webp"
+ },
+ "/assets/shop/camisola_2.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/camisola_2.webp"
+ },
+ "/assets/shop/camisola_onemore_2.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/camisola_onemore_2.webp"
+ },
+ "/assets/shop/camisola_onemore.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/camisola_onemore.webp"
+ },
+ "/assets/shop/camisola_pico_1.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/camisola_pico_1.webp"
+ },
+ "/assets/shop/camisola_pico_2.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/camisola_pico_2.webp"
+ },
+ "/assets/shop/camisola_preta_2.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/camisola_preta_2.webp"
+ },
+ "/assets/shop/camisola_preta.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/camisola_preta.webp"
+ },
+ "/assets/shop/camisola.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/camisola.webp"
+ },
+ "/assets/shop/capri.jpeg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/capri.webp"
+ },
+ "/assets/shop/garrafa.jpeg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/garrafa.webp"
+ },
+ "/assets/shop/toalha.jpg": {
+  "w": 1440,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/shop/toalha.webp"
+ },
+ "/assets/shop/WhatsApp Image 2025-09-13 at 11.41.48 (1).jpeg": {
+  "w": 940,
+  "h": 788
+ },
+ "/assets/shop/WhatsApp Image 2025-09-13 at 11.41.48 (2).jpeg": {
+  "w": 940,
+  "h": 788
+ },
+ "/assets/shop/WhatsApp Image 2025-09-13 at 11.41.48.jpeg": {
+  "w": 940,
+  "h": 788
+ },
+ "/assets/shop/WhatsApp Image 2025-09-13 at 11.41.49 (1).jpeg": {
+  "w": 940,
+  "h": 788
+ },
+ "/assets/shop/WhatsApp Image 2025-09-13 at 11.41.49 (2).jpeg": {
+  "w": 940,
+  "h": 788
+ },
+ "/assets/shop/WhatsApp Image 2025-09-13 at 11.41.49 (3).jpeg": {
+  "w": 940,
+  "h": 788
+ },
+ "/assets/shop/WhatsApp Image 2025-09-13 at 11.41.49 (4).jpeg": {
+  "w": 940,
+  "h": 788
+ },
+ "/assets/shop/WhatsApp Image 2025-09-13 at 11.41.49 (5).jpeg": {
+  "w": 940,
+  "h": 788
+ },
+ "/assets/shop/WhatsApp Image 2025-09-13 at 11.41.49.jpeg": {
+  "w": 940,
+  "h": 788
+ },
+ "/assets/zumpi/237ea699-109a-4ed8-a45b-4e39173de3b6.jpg": {
+  "w": 1280,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/zumpi/237ea699-109a-4ed8-a45b-4e39173de3b6.webp"
+ },
+ "/assets/zumpi/2dca591e-c68a-45f0-ba8d-2071e0fb4509.jpg": {
+  "w": 1066,
+  "h": 1600,
+  "thumb": "/assets/_thumbs/zumpi/2dca591e-c68a-45f0-ba8d-2071e0fb4509.webp"
+ },
+ "/assets/zumpi/2f13da4e-f434-406d-a398-17af186a753b.jpg": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/zumpi/2f13da4e-f434-406d-a398-17af186a753b.webp"
+ },
+ "/assets/zumpi/49712be2-0060-4ebb-b513-974be4631c1f.jpg": {
+  "w": 1280,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/zumpi/49712be2-0060-4ebb-b513-974be4631c1f.webp"
+ },
+ "/assets/zumpi/7a9696fc-7517-4cac-988e-d9dc46e0146e.jpg": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/zumpi/7a9696fc-7517-4cac-988e-d9dc46e0146e.webp"
+ },
+ "/assets/zumpi/a06b9b7b-c46e-4ec1-977b-fee7fe565344.jpg": {
+  "w": 1280,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/zumpi/a06b9b7b-c46e-4ec1-977b-fee7fe565344.webp"
+ },
+ "/assets/zumpi/a7a1e0c4-43d2-4789-9f41-a4ae6459f5e7.jpg": {
+  "w": 1066,
+  "h": 1600,
+  "thumb": "/assets/_thumbs/zumpi/a7a1e0c4-43d2-4789-9f41-a4ae6459f5e7.webp"
+ },
+ "/assets/zumpi/b48ce292-f13d-4a5e-94cc-da966df0a50c.jpg": {
+  "w": 1066,
+  "h": 1599,
+  "thumb": "/assets/_thumbs/zumpi/b48ce292-f13d-4a5e-94cc-da966df0a50c.webp"
+ },
+ "/assets/zumpi/c847bc0b-4af4-468d-a642-6a195f64105f.jpg": {
+  "w": 1920,
+  "h": 1280,
+  "thumb": "/assets/_thumbs/zumpi/c847bc0b-4af4-468d-a642-6a195f64105f.webp"
+ },
+ "/assets/zumpi/c88d69c7-674d-4efb-aacc-372fdf46a705.jpg": {
+  "w": 1600,
+  "h": 1066,
+  "thumb": "/assets/_thumbs/zumpi/c88d69c7-674d-4efb-aacc-372fdf46a705.webp"
+ },
+ "/assets/zumpi/c89ca5bd-c410-4176-94c7-b30b6986bd7f.jpg": {
+  "w": 1600,
+  "h": 1066,
+  "thumb": "/assets/_thumbs/zumpi/c89ca5bd-c410-4176-94c7-b30b6986bd7f.webp"
+ },
+ "/assets/zumpi/dc93feff-407d-4f5d-b2fc-88672638fe98.jpg": {
+  "w": 1280,
+  "h": 1920,
+  "thumb": "/assets/_thumbs/zumpi/dc93feff-407d-4f5d-b2fc-88672638fe98.webp"
+ },
+ "/assets/zumpi/de420076-c555-4eda-85db-f7947fe5cdbb.jpg": {
+  "w": 1600,
+  "h": 1066,
+  "thumb": "/assets/_thumbs/zumpi/de420076-c555-4eda-85db-f7947fe5cdbb.webp"
+ },
+ "/assets/zumpi/f5fd6eab-2b74-4d02-a469-f098d3bf29a2.jpg": {
+  "w": 1600,
+  "h": 1066,
+  "thumb": "/assets/_thumbs/zumpi/f5fd6eab-2b74-4d02-a469-f098d3bf29a2.webp"
+ },
+ "/assets/zumpi/f8d74aa8-49a7-4adc-857e-b370d68c7dde.jpg": {
+  "w": 1066,
+  "h": 1600,
+  "thumb": "/assets/_thumbs/zumpi/f8d74aa8-49a7-4adc-857e-b370d68c7dde.webp"
+ },
+ "/assets/zumpi/hist.jpeg": {
+  "w": 1920,
+  "h": 1440,
+  "thumb": "/assets/_thumbs/zumpi/hist.webp"
+ }
+}
