@@ -3,7 +3,7 @@ import { useContent } from './store';
 import type { Content, Hours, TimeRange } from './types';
 
 /** Endereço do site (links de partilha e sitemap). Muda-se com a variável VITE_SITE_URL. */
-export const SITE_URL = (import.meta.env.VITE_SITE_URL as string | undefined) ?? 'https://vilaplus.pt';
+export const SITE_URL = (import.meta.env.VITE_SITE_URL as string | undefined) ?? 'https://www.vilaplus.pt';
 
 export function whatsappLink(contact: Content['contact'], message?: string): string {
   const base = `https://wa.me/${contact.whatsapp}`;

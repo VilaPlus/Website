@@ -119,7 +119,7 @@ O normal é enviar pelo backoffice. Para as que vivem no repositório:
 
 **Outro alojamento (Apache):** corre `npm run build` e envia o conteúdo de `dist/` (inclui `.htaccess`).
 
-O domínio usado nos links de partilha e no `sitemap.xml` é `https://vilaplus.pt`; para mudar, define a variável de ambiente
+O domínio usado nos links de partilha e no `sitemap.xml` é `https://www.vilaplus.pt`; para mudar, define a variável de ambiente
 `VITE_SITE_URL`.
 
 ## Estrutura
